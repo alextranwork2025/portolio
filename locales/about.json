@@ -1,0 +1,22 @@
+{
+  "vi": {
+    "aboutPage": {
+      "eyebrow": "Về tôi",
+      "title": "Tôi trở thành BA vì thích phần giao thoa khó: nơi mục tiêu kinh doanh, nhu cầu người dùng và ràng buộc kỹ thuật gặp nhau.",
+      "description": "Công việc của tôi là làm cho phần giao thoa đó đủ rõ để đội ngũ có thể hành động tự tin.",
+      "p1": "Tôi bắt đầu từ nền tảng kỹ thuật, nơi tôi học cách hệ thống vận hành khi ý tưởng trở thành triển khai.",
+      "p2": "Theo thời gian, tôi quan tâm nhiều hơn đến các câu hỏi trước khi viết code: đang giải quyết vấn đề gì, ai bị ảnh hưởng, trade-off nào quan trọng và làm sao biết giải pháp hiệu quả.",
+      "p3": "Tôi quan tâm đến tài liệu mà mọi người thật sự dùng. Một BRD, SRS, user story hay acceptance criteria tốt phải giảm nhầm lẫn, không tạo thêm mơ hồ."
+    }
+  },
+  "en": {
+    "aboutPage": {
+      "eyebrow": "About",
+      "title": "I became a BA because I like the hard middle: where business goals, user needs, and technical constraints meet.",
+      "description": "My work is about making that middle understandable enough for teams to act with confidence.",
+      "p1": "I started with a technical foundation, which taught me how systems behave when ideas become implementation.",
+      "p2": "Over time, I became more interested in the questions that happen before code: what problem are we solving, who is affected, what trade-offs matter, and how will we know the solution worked?",
+      "p3": "I care about documentation that people actually use. A good BRD, SRS, story, process map, or acceptance criterion should reduce confusion."
+    }
+  }
+}

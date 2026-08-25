@@ -1,0 +1,62 @@
+{
+  "vi": {
+    "nav": {
+      "home": "Trang chủ",
+      "about": "Về tôi",
+      "projects": "Dự án",
+      "caseStudies": "Case Study",
+      "articles": "Bài viết",
+      "contact": "Liên hệ",
+      "letsTalk": "Kết nối"
+    },
+    "common": {
+      "changeLanguage": "Đổi ngôn ngữ",
+      "toggleDarkMode": "Bật/tắt giao diện tối",
+      "toggleMenu": "Mở menu",
+      "viewCaseStudy": "Xem case study",
+      "mainChallenge": "Thách thức chính",
+      "readCaseStudy": "Đọc case study",
+      "viewArticles": "Xem bài viết",
+      "contents": "Mục lục"
+    },
+    "meta": {
+      "title": "Alex - Business Analyst",
+      "description": "Portfolio cá nhân của Business Analyst, tập trung vào Business Analysis, Product Thinking và Digital Transformation."
+    },
+    "footer": {
+      "role": "Alex - Business Analyst",
+      "tagline": "Kết nối Business & Technology.",
+      "rights": "© 2026 Alex. All rights reserved."
+    }
+  },
+  "en": {
+    "nav": {
+      "home": "Home",
+      "about": "About",
+      "projects": "Projects",
+      "caseStudies": "Case Studies",
+      "articles": "Articles",
+      "contact": "Contact",
+      "letsTalk": "Let's Talk"
+    },
+    "common": {
+      "changeLanguage": "Change language",
+      "toggleDarkMode": "Toggle dark mode",
+      "toggleMenu": "Toggle menu",
+      "viewCaseStudy": "View case study",
+      "mainChallenge": "Main challenge",
+      "readCaseStudy": "Read case study",
+      "viewArticles": "View articles",
+      "contents": "Contents"
+    },
+    "meta": {
+      "title": "Alex - Business Analyst",
+      "description": "Business Analyst portfolio focused on business analysis, product thinking and digital transformation."
+    },
+    "footer": {
+      "role": "Alex - Business Analyst",
+      "tagline": "Bridging Business & Technology.",
+      "rights": "© 2026 Alex. All rights reserved."
+    }
+  }
+}

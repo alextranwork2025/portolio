@@ -1,0 +1,94 @@
+{
+  "vi": {
+    "hero": {
+      "eyebrow": "Business Analyst",
+      "title": "Biến những vấn đề kinh doanh thành giải pháp số rõ ràng.",
+      "description": "Tôi kết nối nhu cầu kinh doanh với công nghệ, chuyển hóa yêu cầu phức tạp thành giải pháp rõ ràng và có thể triển khai. Cách làm của tôi kết hợp discovery, phân tích stakeholder và product thinking.",
+      "primaryCta": "Xem dự án",
+      "secondaryCta": "Về tôi",
+      "name": "Tên",
+      "location": "Địa điểm",
+      "experience": "Kinh nghiệm",
+      "focus": "Trọng tâm",
+      "visualTitle": "Business > Analysis > Solution",
+      "visualText": "Một cách tiếp cận thực tế để giảm mơ hồ."
+    },
+    "aboutPreview": {
+      "eyebrow": "Tôi là ai",
+      "title": "Tôi kết nối mục tiêu kinh doanh với sự rõ ràng trong triển khai.",
+      "description": "Nền tảng của tôi giúp tôi dịch chuyển giữa mục tiêu, ràng buộc, nhu cầu người dùng và hành vi hệ thống.",
+      "p1": "Tôi làm tốt nhất trong những bối cảnh cần cấu trúc: một quy trình chưa rõ, backlog có nhiều giả định, hoặc mục tiêu kinh doanh chưa trở thành giải pháp có thể xây dựng.",
+      "p2": "Tôi không xem requirement là giấy tờ. Tôi xem đó là hệ thống giao tiếp giúp các bên ra quyết định tốt hơn.",
+      "cta": "Đọc câu chuyện"
+    },
+    "sections": {
+      "skillsEyebrow": "Tôi làm gì",
+      "skillsTitle": "Năng lực trải rộng qua phân tích, sản phẩm, tài liệu và hệ thống.",
+      "skillsDescription": "Giá trị không nằm ở danh sách công cụ, mà ở việc biết dùng phương pháp nào để đưa vấn đề tiến lên.",
+      "projectsEyebrow": "Dự án tiêu biểu",
+      "projectsTitle": "Các hệ thống nghiệp vụ được định hình bằng phân tích rõ ràng.",
+      "projectsDescription": "Một vài ví dụ về dự án trong giáo dục, ERP và vận hành nội bộ.",
+      "caseEyebrow": "Cách tôi tư duy",
+      "caseTitle": "Từ vấn đề kinh doanh đến tác động đo lường được.",
+      "caseDescription": "Case study thể hiện cách tôi nhìn bối cảnh, nguyên nhân gốc, trade-off, requirement và outcome.",
+      "workflowEyebrow": "Cách tôi làm việc",
+      "workflowTitle": "Một workflow để biến sự mơ hồ thành quyết định chung.",
+      "workflowDescription": "Mỗi bước tạo kết nối rõ hơn giữa vấn đề kinh doanh, người dùng, hành vi hệ thống và tác động kỳ vọng.",
+      "exploringEyebrow": "Đang khám phá",
+      "exploringTitle": "AI x Business Analysis",
+      "exploringDescription": "Khám phá cách AI cải thiện requirement analysis, documentation, stakeholder communication và BA workflows.",
+      "articlesEyebrow": "Tri thức",
+      "articlesTitle": "Viết về phân tích, product thinking và AI.",
+      "articlesDescription": "Những ghi chú ngắn từ quá trình tôi học, xây dựng và tinh chỉnh thực hành BA.",
+      "contactEyebrow": "Kết nối",
+      "contactTitle": "Cùng xây dựng điều gì đó có ý nghĩa.",
+      "contactCta": "Kết nối"
+    }
+  },
+  "en": {
+    "hero": {
+      "eyebrow": "Business Analyst",
+      "title": "Turning Business Problems into Clear Digital Solutions.",
+      "description": "I bridge the gap between business needs and technology, turning complex requirements into clear, actionable solutions. My work combines structured discovery, stakeholder alignment, and product thinking.",
+      "primaryCta": "Explore My Work",
+      "secondaryCta": "About Me",
+      "name": "Name",
+      "location": "Location",
+      "experience": "Experience",
+      "focus": "Focus",
+      "visualTitle": "Business > Analysis > Solution",
+      "visualText": "A practical method for reducing ambiguity."
+    },
+    "aboutPreview": {
+      "eyebrow": "Who I am",
+      "title": "I connect business intent with delivery clarity.",
+      "description": "My background helps me translate between goals, constraints, user needs, and system behavior.",
+      "p1": "I work best in spaces where teams need structure: an unclear process, a backlog full of mixed assumptions, or a business goal that has not yet become a buildable solution.",
+      "p2": "I do not treat requirements as paperwork. I treat them as a communication system between people who need to make better decisions.",
+      "cta": "Read my story"
+    },
+    "sections": {
+      "skillsEyebrow": "What I do",
+      "skillsTitle": "Capability across analysis, product, documentation, and systems.",
+      "skillsDescription": "The value is not a list of tools. It is knowing when to use each method to move a problem forward.",
+      "projectsEyebrow": "Selected projects",
+      "projectsTitle": "Business systems shaped through clear analysis.",
+      "projectsDescription": "A few examples of projects across education, ERP, and internal operations.",
+      "caseEyebrow": "How I think",
+      "caseTitle": "From business problem to measurable impact.",
+      "caseDescription": "Case studies show context, root cause, trade-offs, requirements, and outcomes.",
+      "workflowEyebrow": "How I work",
+      "workflowTitle": "A workflow for turning ambiguity into shared decisions.",
+      "workflowDescription": "Each step creates a clearer connection between the business problem, users affected, system behavior, and expected impact.",
+      "exploringEyebrow": "Currently exploring",
+      "exploringTitle": "AI x Business Analysis",
+      "exploringDescription": "Exploring how AI can improve requirement analysis, documentation, stakeholder communication and BA workflows.",
+      "articlesEyebrow": "Knowledge",
+      "articlesTitle": "Writing about analysis, product thinking, and AI.",
+      "articlesDescription": "Short notes from what I am learning, building, and refining in my BA practice.",
+      "contactEyebrow": "Let's connect",
+      "contactTitle": "Let's build something meaningful.",
+      "contactCta": "Let's Connect"
+    }
+  }
+}

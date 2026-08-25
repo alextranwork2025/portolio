@@ -1,0 +1,6 @@
+import { PageContainer } from "@/components/layout/PageContainer";
+import { SectionTitle } from "@/components/ui/SectionTitle";
+import { skillGroups } from "@/data/skills";
+import { createTranslator, getLocale } from "@/lib/i18n";
+type Props = { params: Promise<{ locale: string }> };
+export default async function SkillsPage({ params }: Props) { const t = createTranslator(getLocale((await params).locale)); return <PageContainer><SectionTitle eyebrow={t("sections.skillsEyebrow")} title={t("sections.skillsTitle")} description={t("sections.skillsDescription")} /><div className="mt-12 grid gap-6">{skillGroups.map((group) => <section key={group.title} className="rounded-2xl border border-neutral-200 bg-white p-6 dark:border-neutral-800 dark:bg-neutral-950"><h2 className="font-serif text-3xl text-neutral-950 dark:text-neutral-50">{group.title}</h2><p className="mt-3 text-sm leading-7 text-neutral-600 dark:text-neutral-400">{group.description}</p><div className="mt-6 grid gap-3 md:grid-cols-2">{group.skills.map((skill) => <article key={skill.name} className="rounded-xl border border-neutral-200 p-4 dark:border-neutral-800"><h3 className="font-semibold text-neutral-950 dark:text-neutral-50">{skill.name}</h3><p className="mt-2 text-sm leading-6 text-neutral-600 dark:text-neutral-400">{skill.use}</p></article>)}</div></section>)}</div></PageContainer>; }

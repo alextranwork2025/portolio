@@ -1,0 +1,32 @@
+{
+  "vi": {
+    "contactPage": {
+      "eyebrow": "Liên hệ",
+      "title": "Cùng xây dựng điều gì đó có ý nghĩa.",
+      "description": "Hãy chia sẻ vấn đề kinh doanh, câu hỏi sản phẩm hoặc workflow bạn đang muốn làm rõ.",
+      "email": "Email",
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "location": "Địa điểm",
+      "name": "Tên",
+      "subject": "Chủ đề",
+      "message": "Nội dung",
+      "send": "Gửi tin nhắn"
+    }
+  },
+  "en": {
+    "contactPage": {
+      "eyebrow": "Contact",
+      "title": "Let's build something meaningful.",
+      "description": "Share the business problem, product question, or workflow you are trying to clarify.",
+      "email": "Email",
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "location": "Location",
+      "name": "Name",
+      "subject": "Subject",
+      "message": "Message",
+      "send": "Send Message"
+    }
+  }
+}

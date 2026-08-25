@@ -1,0 +1,8 @@
+import { notFound } from "next/navigation";
+import { CaseStudyHeader } from "@/components/case-study/CaseStudyHeader";
+import { CaseStudySection } from "@/components/case-study/CaseStudySection";
+import { PageContainer } from "@/components/layout/PageContainer";
+import { Badge } from "@/components/ui/Badge";
+import { caseStudies } from "@/data/case-studies";
+type Props = { params: Promise<{ locale: string; slug: string }> };
+export default async function CasePage({ params }: Props) { const { slug } = await params; const item = caseStudies.find((entry) => entry.slug === slug); if (!item) notFound(); const sections = [["Stakeholders", item.stakeholders], ["User Problems", item.userProblems], ["Current Process", item.currentProcess], ["Pain Points", item.painPoints], ["Requirements", item.requirements], ["Business Rules", item.businessRules], ["Impact", item.impact]] as const; return <PageContainer><CaseStudyHeader caseStudy={item} /><div className="mt-12 rounded-2xl border border-neutral-200 bg-white p-6 dark:border-neutral-800 dark:bg-neutral-950"><CaseStudySection title="Context"><p>{item.context}</p></CaseStudySection><CaseStudySection title="Business Problem"><p>{item.businessProblem}</p></CaseStudySection><CaseStudySection title="Root Cause"><p>{item.rootCause}</p></CaseStudySection><CaseStudySection title="Proposed Solution"><p>{item.proposedSolution}</p></CaseStudySection>{sections.map(([title, values]) => <CaseStudySection key={title} title={title}><div className="flex flex-wrap gap-2">{values.map((value) => <Badge key={value}>{value}</Badge>)}</div></CaseStudySection>)}</div></PageContainer>; }
