@@ -50,3 +50,16 @@ Release candidate approved on 2026-12-19; local production-mode lint/build and 3
 [PF-018 #26](https://github.com/alextranwork2025/portolio/issues/26), P1: Payroll Lab with three preset scenarios; validation engine and approval/lock guardrails; localized session log and traceability cards. Preview-only until owner approval. Split from #12; HRM/other demos, authentic authorization, calculation, uploads and AI out of scope. #23 mobile/accessibility and #25 privacy/analytics remain open.
 
 2026-12-19: owner approved Payroll Lab release. Seven state tests, lint/build and local production smoke (36 sitemap URLs) pass. Live smoke and final status tracked in #26. Remaining mobile/accessibility/analytics work is separate (#23/#25).
+
+## v1.4 — BA Artifact Library (PF-019 / #29)
+Roadmap approved 2026-12-19. Operational tracking: [PF-019 #29](https://github.com/alextranwork2025/portolio/issues/29).
+
+| Item | Priority | Story / acceptance | Status |
+|---|---|---|---|
+| AL-01 | P1 | As a recruiter, browse 10 bilingual worked samples, filter by category and search without Vietnamese diacritics; reset and empty results are clear. | Implemented; preview UAT pending |
+| AL-02 | P1 | As a BA, open each detail, navigate sections, download matching localized UTF-8 Markdown, follow related artifacts and Payroll Lab case. | Implemented; preview UAT pending |
+| AL-03 | P1 | As owner, review all 10 fictional samples; trace requirement, rule, AC and UAT identifiers consistently. No client information or claimed UAT results. | Content drafted; owner review pending |
+| AL-04 | P0 | As owner, keep pending library preview-only: production hides navigation, listing and case links; returns 404 for all library routes and downloads; excludes sitemap. | Implemented; release gate closed |
+| AL-05 | P1 | As owner, run automated regression, locale/download/visibility tests, responsive and keyboard review, and confirm Vercel preview before separate release approval. | QA/review in progress |
+
+Not in scope: PDF/DOCX export, uploads, CMS, paid downloads, authentication, tracking, real-company records, AI assistant. No new dependencies.

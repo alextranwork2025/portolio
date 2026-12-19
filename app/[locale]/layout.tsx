@@ -1,3 +1,4 @@
+import { showArtifactLibrary } from "@/lib/artifact/visibility";
 import { getVisibleArticles } from "@/data/articles";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -14,5 +15,5 @@ export function generateStaticParams() { return locales.map(locale=>({locale}));
 export default async function LocaleLayout({children,params}:Props) {
   const {locale:value}=await params;
   if (!isLocale(value)) notFound();
-  return <RootDocument lang={value}><Navbar locale={value} showArticles={getVisibleArticles(value).length>0}/><main id="main-content" tabIndex={-1} className="flex-1 scroll-mt-20" lang={value}>{children}</main><Footer locale={value}/></RootDocument>;
+  return <RootDocument lang={value}><Navbar locale={value} showArticles={getVisibleArticles(value).length>0} showArtifacts={showArtifactLibrary()}/><main id="main-content" tabIndex={-1} className="flex-1 scroll-mt-20" lang={value}>{children}</main><Footer locale={value}/></RootDocument>;
 }

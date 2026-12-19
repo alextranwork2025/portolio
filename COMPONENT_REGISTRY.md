@@ -34,3 +34,6 @@ Reuse PageContainer, Container, SectionTitle, Button, Badge, Icon, ExampleFilter
 
 ## v1.3 Payroll Validation Lab reuse
 Reuse PageContainer, SectionTitle, Button, Badge, ExampleDetail, existing Case Study routes, locale and SEO utilities. New PayrollLab client component isolates in-memory workflow, localized interaction and event log. Pure lib/demo/payroll.ts engine independently unit-tested. Preview gate in lib/demo/visibility.ts controls CTA, route and sitemap. No new packages or edits to shared navigation/theme.
+
+## v1.4 BA Artifact Library reuse
+Reuse PageContainer, Badge, Button, Navbar, ExampleDetail, existing locale/SEO utilities and layout spacing. ArtifactCatalog is a focused client boundary (localized summaries, query/category state only); server pages and download route read typed lib/artifact/catalog.ts as a single source. Detail TOC, mobile labeled rows and desktop tables use existing styles. Pure filter.ts and visibility.ts separate discovery and publication rules. No new dependencies or shared theme changes.

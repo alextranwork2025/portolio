@@ -1,3 +1,4 @@
+import { showArtifactLibrary } from "@/lib/artifact/visibility";
 import { PageContainer } from "@/components/layout/PageContainer";
 import { ProcessDiagram } from "@/components/case-study/ProcessDiagram";
 import { Deliverables } from "@/components/case-study/Deliverables";
@@ -45,6 +46,7 @@ export function ExampleDetail({locale,item,kind}:{locale:Locale;item:Item;kind:s
       </div>
       <p className="mt-3 text-xs leading-6 text-neutral-600 dark:text-neutral-400">{l("Bài toán và tài liệu bên dưới là thiết kế minh họa, không phải hồ sơ dự án thực tế hoặc kết quả đã triển khai.","The scenario and artifacts below are illustrative designs, not actual project records or delivered outcomes.")}</p>
       {item.slug==="payroll-validation"&&showPayrollLab()&&<div className="mt-5 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-[var(--accent)] bg-[var(--accent-soft)] p-4 sm:p-5"><div><h2 className="font-semibold text-[var(--accent)]">{l("Thử quy trình trực tiếp","Try the interactive workflow")}</h2><p className="mt-1 text-sm leading-6">{l("Kiểm tra dữ liệu giả lập, xử lý sai lệch và khóa kỳ theo Business Rules.","Validate synthetic data, resolve issues and lock a period according to business rules.")}</p></div><Button href={withLocale(locale,"/case-studies/payroll-validation/demo")}>{l("Mở Payroll Lab","Open Payroll Lab")}</Button></div>}
+      {item.slug==="payroll-validation"&&showArtifactLibrary()&&<div className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-neutral-200 p-4 dark:border-neutral-800"><p className="text-sm leading-6">{l("Xem bộ 10 tài liệu mẫu liên kết với bài toán này.","Explore 10 connected sample artifacts for this scenario.")}</p><Button href={withLocale(locale,"/artifacts")} variant="secondary">{l("Thư viện tài liệu","Artifact library")}</Button></div>}
     </header>
     <div className="mt-6 grid gap-4 lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-10">
       <aside className="min-w-0">

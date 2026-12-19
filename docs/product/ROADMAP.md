@@ -36,3 +36,14 @@ v1.1 production commit 42465bf9 approved and verified (PR #22); PF-015 closed wi
 v1.2 production released and verified 19/12/2026, PR #24, commit `a1c604d7`; #11 closed within Knowledge Hub scope. [PF-018 #26](https://github.com/alextranwork2025/portolio/issues/26) implements a focused Payroll Validation Lab (one interactive case + BRD/RTM/UAT). Preview first; owner signs off before publication. Additional HRM/ERP labs after usability evidence; AI discovery remains #12, analytics #25.
 
 - 2026-12-19: v1.3 owner approval received, release gate on; local QA passed. Live deployment evidence tracked in #26 / PR #27. Future lab scope remains subject to discovery.
+
+## Approved direction — v1.4 onward (2026-12-19)
+| Version | Outcome | Status / exit |
+|---|---|---|
+| v1.4 BA Artifact Library | 10 bilingual worked samples, search/filter, detail, editable Markdown downloads, connected Payroll Lab evidence | In implementation on PF-019 #29; preview, owner content sign-off, QA, then release |
+| v1.5 Interactive Demo Center | Curated entry to interactive demos; discover next HRM/ERP scenario | Proposed next after v1.4; scope separately |
+| v1.6 BA Methodology | Explain practical BA lifecycle and techniques with traceable examples | Planned; validate audience and scope |
+| v1.7 Professional Services | Clearly scoped profile/services and contact journey | Planned; owner approves service claims |
+| v2.0 AI Portfolio Assistant | AI-assisted visitor Q&A | On hold by owner; do not implement until explicitly resumed |
+
+Earlier AI discovery in #12 is superseded by this approved sequence; #23 usability/accessibility and #25 analytics/privacy remain separate. No implementation of analytics without approval.
