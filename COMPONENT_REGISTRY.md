@@ -40,3 +40,6 @@ Reuse PageContainer, Badge, Button, Navbar, ExampleDetail, existing locale/SEO u
 
 ## v1.5 Interactive Demo Center reuse
 Reuse PageContainer, Badge, Button, SectionTitle, Container, Navbar, locale/SEO helpers and existing Payroll Lab route. Isolated client components HrmLab, WorkflowLab, RulesLab share Feedback and Log within components/demo-center/Labs.tsx; pure engine.ts independently tested. Typed catalog provides bilingual task/trace links for server pages. Gate is separate from Payroll and Artifact Library. No new dependencies or theme changes.
+
+## v1.6 BA Methodology reuse
+Reuse PageContainer, Badge, Button, Container, SectionTitle, Navbar, locale/SEO helpers and existing portfolio paths. Server-rendered hub and details consume typed bilingual lib/methodology/catalog.ts; ReadinessChecklist is the isolated client component with pure checklist.ts state/Markdown helpers. No new UI package, persistent storage or theme changes. Shared navigation gains gated item and compact spacing only when methodology is visible.

@@ -1,3 +1,5 @@
+import { isMethodologyPublished } from "@/lib/methodology/visibility";
+import { methodologySlugs } from "@/lib/methodology/catalog";
 import { isDemoCenterPublished } from "@/lib/demo-center/visibility";
 import { demoSlugs } from "@/lib/demo-center/catalog";
 import { isArtifactLibraryPublished } from "@/lib/artifact/visibility";
@@ -12,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const base=getBaseUrl();
   const routes=["","/about","/skills","/projects","/case-studies","/contact",...experienceSlugs.map(s=>`/projects/${s}`),...exampleSlugs.map(s=>`/case-studies/${s}`)];
   if(isPayrollLabPublished())routes.push("/case-studies/payroll-validation/demo");
+  if(isMethodologyPublished())routes.push("/methodology",...methodologySlugs.map(s=>`/methodology/${s}`));
   if(isDemoCenterPublished())routes.push("/demos",...demoSlugs.map(s=>`/demos/${s}`));
   if(isArtifactLibraryPublished())routes.push("/artifacts",...artifactSlugs.map(s=>`/artifacts/${s}`));
   const published=getPublishedArticles();
