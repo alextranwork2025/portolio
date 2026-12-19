@@ -152,3 +152,6 @@ Owner requested continuation 2026-12-19 after v1.5. Business objective: make the
 | BM-05 | QA/release | Verify bilingual content completeness, evidence paths, checklist logic, HTTP/regression builds and browser visual/keyboard review; Vercel preview then owner publication approval, separate gate change and production smoke. |
 
 Out of scope: external research certification, paid templates, accounts, persistent checklist state, analytics, AI Assistant, confidential deliverables, new dependencies. All public-source examples are synthetic; source is visible in GitHub and must never contain confidential content. Rollback: disable methodology gate or revert feature release. Stage checklist is a self-review aid, not project approval.
+
+### Release decision (2026-12-19)
+Owner approved all BA Methodology content, five guides and interactive toolkit. Publication gate enabled; bilingual hub and stage URLs added to sitemap (78 total). Framework remains a proposed illustrative approach, not certified or claimed client outcomes. 26/26 unit tests, lint/build and 115 local production HTTP checks passed. Live verification and full device/keyboard follow-up tracked in #33 and #23. No persistence or new tracking.
