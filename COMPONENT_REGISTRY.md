@@ -37,3 +37,6 @@ Reuse PageContainer, SectionTitle, Button, Badge, ExampleDetail, existing Case S
 
 ## v1.4 BA Artifact Library reuse
 Reuse PageContainer, Badge, Button, Navbar, ExampleDetail, existing locale/SEO utilities and layout spacing. ArtifactCatalog is a focused client boundary (localized summaries, query/category state only); server pages and download route read typed lib/artifact/catalog.ts as a single source. Detail TOC, mobile labeled rows and desktop tables use existing styles. Pure filter.ts and visibility.ts separate discovery and publication rules. No new dependencies or shared theme changes.
+
+## v1.5 Interactive Demo Center reuse
+Reuse PageContainer, Badge, Button, SectionTitle, Container, Navbar, locale/SEO helpers and existing Payroll Lab route. Isolated client components HrmLab, WorkflowLab, RulesLab share Feedback and Log within components/demo-center/Labs.tsx; pure engine.ts independently tested. Typed catalog provides bilingual task/trace links for server pages. Gate is separate from Payroll and Artifact Library. No new dependencies or theme changes.

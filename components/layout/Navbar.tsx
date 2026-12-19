@@ -10,12 +10,12 @@ import { cn } from "@/lib/utils";
 import { createTranslator, withLocale } from "@/lib/i18n";
 import type { Locale } from "@/types/content";
 
-export function Navbar({ locale, showArticles = false, showArtifacts = false }: { locale: Locale; showArticles?: boolean; showArtifacts?: boolean }) {
+export function Navbar({ locale, showArticles = false, showArtifacts = false, showDemos = false }: { locale: Locale; showArticles?: boolean; showArtifacts?: boolean; showDemos?: boolean }) {
   const pathname = usePathname();
   const [openPath, setOpenPath] = useState<string | null>(null);
   const open = openPath === pathname;
   const t = createTranslator(locale);
-  const links = (["projects", "caseStudies", "articles", "artifacts", "about", "skills", "contact"] as const).filter(item => (item !== "articles" || showArticles) && (item !== "artifacts" || showArtifacts));
+  const links = (["projects", "caseStudies", "articles", "artifacts", "demos", "about", "skills", "contact"] as const).filter(item => (item !== "articles" || showArticles) && (item !== "artifacts" || showArtifacts) && (item !== "demos" || showDemos));
   function toggleTheme() {
     const next = !document.documentElement.classList.contains("dark");
     document.documentElement.classList.toggle("dark", next);
@@ -29,7 +29,7 @@ export function Navbar({ locale, showArticles = false, showArtifacts = false }: 
         "flex min-h-11 items-center rounded-lg px-3 text-sm font-medium transition",
         active ? "bg-[var(--accent-soft)] text-[var(--accent)]" : "text-neutral-600 hover:text-neutral-950 dark:text-neutral-300 dark:hover:text-neutral-50",
         mobile && "w-full"
-      )}>{item==="artifacts"?(locale==="vi"?"Tài liệu":"Artifacts"):t(`nav.${item}`)}</Link>;
+      )}>{item==="artifacts"?(locale==="vi"?"Tài liệu":"Artifacts"):item==="demos"?"Demo":t(`nav.${item}`)}</Link>;
     });
   }
   return <header lang={locale} className="sticky top-0 z-50 border-b border-neutral-200/80 bg-[var(--background)]/95 backdrop-blur dark:border-neutral-800/80" onKeyDown={e => { if (e.key === "Escape" && open) { setOpenPath(null); document.getElementById("mobile-menu-toggle")?.focus(); } }}>

@@ -123,3 +123,16 @@ All ten examples reviewed in two locales; consistent cross-references and downlo
 
 ### Release decision — 2026-12-19
 Owner approved v1.4 publication of all ten fictional bilingual artifacts. Publication gate enabled; index public catalog/detail pages; all Markdown downloads remain noindex. Existing CV noindex and no tracking retained. Automated production smoke and unit tests passed; live verification and browser usability follow-up tracked separately in #29 and #23.
+
+## 18. v1.5 — Interactive Demo Center (PF-020 / #31)
+Owner approved implementation 2026-12-19. Objective: give recruiters and BA practitioners direct, short interactions demonstrating observable requirement-to-behavior evidence. All new examples fictional; no production/client claims. Reuse Payroll Lab URL and its existing evidence without rewriting it. The catalog must route to four Labs in VI/EN and link to artifacts. Each new Lab has clear task, inputs, results, localized status, reset and REQ/BR/AC evidence.
+
+| ID | Requirement | Acceptance |
+|---|---|---|
+| DC-01 | Discover four demos | VI/EN hub, localized titles/tasks, links to Payroll and three new labs; navigation and home CTA appear only when visible. Unknown demo 404. |
+| DC-02 | HRM profile readiness | Three synthetic presets. Required code/department/position (HR-BR-01), demo department-position mapping (HR-BR-02), start confirmation (HR-BR-03). Editing invalidates validation, invalid or unchecked profile cannot activate, final state rejects direct editing. |
+| DC-03 | Request workflow | Three simulated actors; requester submits 1–20 equipment units with purpose, manager approves below 5; >=5 requires reviewer. Wrong role/state rejected, return resubmits through manager, approved is final. Session event log; no real authorization. |
+| DC-04 | Decision table | Quantity integer 1–100, stock integer 0–100. First-match priority: invalid input, hold, unconfirmed address, insufficient stock, ready. Live rule explanation and presets; stock equal to quantity is ready. |
+| DC-05 | Traceability, accessibility and release | REQ/BR/AC cards; semantic forms, keyboard focus, responsive layout, deterministic unit tests and bilingual HTTP checks. Production before approval hides catalog/CTA/nav, 404 for new routes; preview noindex; exclusions from sitemap. Payroll and artifacts remain public. Owner UAT before release, then enable gate and verify deployment. |
+
+Out of scope: actual employee records/decision-making, actual role permissions, inventory integrations, database/storage, uploads, payroll calculations, telemetry, AI, payments, external APIs. All inputs are synthetic controls in page memory; thresholds and mappings illustrative. No new packages. Reuse existing font, theme, locale and components. Rollback: disable Demo Center gate or revert release commit; Payroll Lab remains independent.
