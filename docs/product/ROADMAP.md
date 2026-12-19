@@ -20,3 +20,7 @@ Dependencies: approved content -> implementation -> validation -> release. S2/S3
 4. Sprint 4: full accessibility, QA and release validation; measurement only after privacy review.
 
 Knowledge Hub moves after UX refinement; earlier baseline roadmap remains historical.
+
+### Release evidence (19/12/2026)
+- Sprint 1 owner-approved, PR #19 merged, Vercel production verified HTTP 200 on VI and EN.
+- Sprint 2 project detail pages: four CV-backed experience entries on a separate branch, pending preview and owner content acceptance. Sprint 3 artifacts remain separate.

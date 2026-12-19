@@ -18,3 +18,6 @@ Reused Navbar, Footer, Hero, AboutPreview, ContactCTA, Container, PageContainer,
 
 ## v1.1 Sprint 1 reuse
 Reused Container, Button, Badge, Icon, SectionTitle, Hero, Navbar, LanguageSwitcher, Footer, ContactCTA, PageContainer and ExampleList. Added ExperienceGrid to share CV-backed project summaries between Home and Projects without duplicating content; ExampleList retains detailed simulation links and gains optional filters for the featured section.
+
+## v1.1 Sprint 2 reuse
+ExperienceGrid now consumes data/experience.ts for summaries and detail links. Added ExperienceDetail, reusing PageContainer, Badge, Button, Icon and CaseStudySection; actual experience is kept distinct from simulated ExampleDetail, preserving existing routes.
