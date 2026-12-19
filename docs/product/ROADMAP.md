@@ -41,7 +41,7 @@ v1.2 production released and verified 19/12/2026, PR #24, commit `a1c604d7`; #11
 | Version | Outcome | Status / exit |
 |---|---|---|
 | v1.4 BA Artifact Library | 10 bilingual worked samples, search/filter, detail, editable Markdown downloads, connected Payroll Lab evidence | Owner approved; release candidate passed automated production QA; PR #30 / #29 for live verification |
-| v1.5 Interactive Demo Center | Curated entry to interactive demos; discover next HRM/ERP scenario | Implementation approved; preview and owner review pending (#31) |
+| v1.5 Interactive Demo Center | Curated entry to interactive demos; discover next HRM/ERP scenario | Owner approved all three new Labs; production QA passed; release via PR #32 / #31 |
 | v1.6 BA Methodology | Explain practical BA lifecycle and techniques with traceable examples | Planned; validate audience and scope |
 | v1.7 Professional Services | Clearly scoped profile/services and contact journey | Planned; owner approves service claims |
 | v2.0 AI Portfolio Assistant | AI-assisted visitor Q&A | On hold by owner; do not implement until explicitly resumed |
@@ -50,3 +50,5 @@ Earlier AI discovery in #12 is superseded by this approved sequence; #23 usabili
 
 ### v1.5 delivery decision (2026-12-19)
 Owner approved implementation of [PF-020 #31](https://github.com/alextranwork2025/portolio/issues/31): preserve Payroll Lab, deliver HRM profile readiness, equipment approval Workflow Lab, and order decision table Business Rules Lab. Bilingual hub plus interconnected evidence. Preview first; separately approve content and production release. v1.6 Methodology and v1.7 Services remain planned; AI Assistant on hold. v1.4 production verified at commit 538bf9e2 (PR #30, issue #29 closed).
+
+- v1.5 release approval 2026-12-19; local production validation passed. Live deployment evidence tracked in #31. Next: v1.6 BA Methodology, subject to scope approval. AI Assistant remains on hold.

@@ -136,3 +136,6 @@ Owner approved implementation 2026-12-19. Objective: give recruiters and BA prac
 | DC-05 | Traceability, accessibility and release | REQ/BR/AC cards; semantic forms, keyboard focus, responsive layout, deterministic unit tests and bilingual HTTP checks. Production before approval hides catalog/CTA/nav, 404 for new routes; preview noindex; exclusions from sitemap. Payroll and artifacts remain public. Owner UAT before release, then enable gate and verify deployment. |
 
 Out of scope: actual employee records/decision-making, actual role permissions, inventory integrations, database/storage, uploads, payroll calculations, telemetry, AI, payments, external APIs. All inputs are synthetic controls in page memory; thresholds and mappings illustrative. No new packages. Reuse existing font, theme, locale and components. Rollback: disable Demo Center gate or revert release commit; Payroll Lab remains independent.
+
+### Release decision (2026-12-19)
+Owner approved all three new Labs and production release. Demo Center publication gate enabled; public hub/detail URLs included in sitemap (66 total). Existing Payroll Lab/Artifact Library/CV policies unchanged. 21/21 unit tests, lint/build, 99 local production HTTP checks pass. Live verification and full mobile/keyboard follow-up tracked in #31/#23. No actual authorization, data storage or AI.
