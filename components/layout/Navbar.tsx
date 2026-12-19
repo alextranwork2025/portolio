@@ -13,7 +13,7 @@ import type { Locale } from "@/types/content";
 export function Navbar({ locale }: { locale: Locale }) {
   const [open, setOpen] = useState(false);
   const t = createTranslator(locale);
-  const links = ["about", "projects", "caseStudies", "articles", "contact"] as const;
+  const links = ["about", "skills", "projects", "caseStudies", "contact"] as const;
   function toggleTheme() {
     const next = !document.documentElement.classList.contains("dark");
     document.documentElement.classList.toggle("dark", next);

@@ -7,7 +7,8 @@
       "caseStudies": "Case Study",
       "articles": "Bài viết",
       "contact": "Liên hệ",
-      "letsTalk": "Kết nối"
+      "letsTalk": "Kết nối",
+      "skills": "Kỹ năng"
     },
     "common": {
       "changeLanguage": "Đổi ngôn ngữ",
@@ -37,7 +38,8 @@
       "caseStudies": "Case Studies",
       "articles": "Articles",
       "contact": "Contact",
-      "letsTalk": "Let's Talk"
+      "letsTalk": "Let's Talk",
+      "skills": "Skills"
     },
     "common": {
       "changeLanguage": "Change language",

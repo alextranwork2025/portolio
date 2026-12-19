@@ -1,0 +1,22 @@
+# Product Backlog — v0.1
+
+Draft scope. GitHub Issues are the operational source for status and AC; this file is the baseline index, not a second task tracker. All issues are newly created and not yet accepted. Existing features are candidates for verification/reuse.
+
+| ID / Issue | Epic | Priority | Sprint | Summary | Estimate (h) | Depends on |
+|---|---|---|---|---|---:|---|
+| [PF-001](https://github.com/alextranwork2025/portolio/issues/3) | Foundation | P0 | S1 | Audit hiện trạng và Component Registry | 3 | — |
+| [PF-002](https://github.com/alextranwork2025/portolio/issues/1) | Content | P0 | S1 | Chốt nội dung và quyền công khai | 2 | — |
+| [PF-003](https://github.com/alextranwork2025/portolio/issues/2) | Profile | P0 | S2 | Hoàn thiện Home và hồ sơ nghề nghiệp | 3 | PF-001/002 |
+| [PF-004](https://github.com/alextranwork2025/portolio/issues/6) | Evidence | P0 | S2 | Danh mục năng lực và dự án | 2 | PF-001/002 |
+| [PF-005](https://github.com/alextranwork2025/portolio/issues/4) | Evidence | P0 | S2 | Chuẩn hóa trang Case Study | 3 | PF-001/002 |
+| [PF-006](https://github.com/alextranwork2025/portolio/issues/5) | Evidence | P0 | S3 | Biên tập ≥3 Case Study được duyệt | 6 | PF-005 |
+| [PF-007](https://github.com/alextranwork2025/portolio/issues/9) | Contact | P0 | S3 | CV và kênh liên hệ | 2 | PF-002 |
+| [PF-008](https://github.com/alextranwork2025/portolio/issues/7) | Experience | P0 | S3 | Hoàn thiện VI/EN và responsive | 4 | PF-003/004/005/006/007 |
+| [PF-009](https://github.com/alextranwork2025/portolio/issues/8) | Quality | P0 | S4 | SEO, accessibility và kiểm thử release | 4 | PF-008 |
+| [PF-010](https://github.com/alextranwork2025/portolio/issues/10) | Release | P0 | S4 | Deploy và nghiệm thu MVP | 2 | PF-009 |
+| [PF-011](https://github.com/alextranwork2025/portolio/issues/11) | Growth | P1 | Post-MVP | Knowledge Hub và theo dõi hiệu quả | TBD | PF-010 |
+| [PF-012](https://github.com/alextranwork2025/portolio/issues/12) | Innovation | P2 | Future | Interactive demo và AI Portfolio | TBD | PF-010 |
+
+P0 estimated effort: 31 hours (rough; re-estimate after baseline; waiting for approvals excluded).
+Priority: P0 release blocker, P1 next release, P2 future discovery.
+Refinement: owner confirms story, AC, dependencies and public-content approval before Ready. Split work items if too large. Do not infer completion from files alone.

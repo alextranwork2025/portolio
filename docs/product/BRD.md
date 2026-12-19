@@ -1,0 +1,76 @@
+# BRD — Personal Portfolio (BA)
+Version 0.1 | Draft | 2026-12-19
+
+## 1. Purpose
+A recruiter or hiring manager needs to understand a Business Analyst's profile quickly and assess capabilities through credible project evidence. A personal portfolio provides a single shareable destination for career information, projects, case studies and contact.
+
+## 2. Stakeholders and intended outcomes
+| Stakeholder | Need | Success indicator |
+|---|---|---|
+| Product owner | Maintain a credible public portfolio | Approved content and one production URL |
+| Recruiter | Quickly understand positioning and contact | Core profile and contact discoverable within 2 minutes in a moderated test |
+| Hiring manager | Evaluate how business problems are analyzed | At least 3 complete, approved case studies |
+| Developer / AI agent | Implement consistent changes | Issue, AC, reusable components, PR and verified tests |
+
+Candidate KPIs (targets, not measured outcomes): 3/3 case studies approved; all P0 items accepted; zero known broken P0 links; 3 sample viewers can find a case and contact within 2 minutes. Analytics and conversion targets deferred until baseline exists.
+
+## 3. Scope
+MVP includes Home, About with experience, Skills, Projects/list/detail, Case Studies/list/detail, CV access and Contact, VI/EN, responsive layout, light/dark theme, essential SEO and production release.
+Out of scope: authentication, database, job marketplace, CMS/admin, AI chatbot, analytics tracking and interactive demos. Existing Articles may remain only with approved content (full Knowledge Hub P1).
+Assumption: static data/content in current Next.js repository is sufficient. No migration to another stack without an approved change request.
+
+## 4. Current-state review (source inspection only)
+- Next.js App Router, TypeScript, Tailwind CSS and React; existing package scripts dev/build/lint.
+- Existing routes under app/[locale]: home, about, skills, projects and slug, case-studies and slug, articles and slug, contact; root locale redirect; sitemap and robots.
+- Existing shared components and data/profile, data/projects, data/case-studies, data/skills, locales and types/content.
+- Home currently renders hero, about preview, workflow, contact CTA. About is prose only; skills route exists but is not in the observed main navigation. Contact uses mailto; it is not proof of server-side delivery.
+- Case detail reads case-studies data and renders selected fields; futureProcess and acceptanceCriteria exist in types but are not rendered in inspected detail route. Full translation of dynamic content not established.
+- Gap candidates, not verified bugs: approved CV asset/link, experience timeline, full case-study structure, localization parity, accessibility, real production URL, deployment evidence. Verify in PF-001 before implementing.
+
+## 5. Business requirements
+| ID | Requirement | Priority | Work item |
+|---|---|---|---|
+| BR-01 | Establish baseline and shared component inventory | P0 | [PF-001](https://github.com/alextranwork2025/portolio/issues/3) |
+| BR-02 | Approve public content before publication | P0 | [PF-002](https://github.com/alextranwork2025/portolio/issues/1) |
+| BR-03 | Clear professional positioning, profile and experience | P0 | [PF-003](https://github.com/alextranwork2025/portolio/issues/2) |
+| BR-04 | Discover skills and project evidence | P0 | [PF-004](https://github.com/alextranwork2025/portolio/issues/6) |
+| BR-05 | Standard case structure and three approved cases | P0 | [PF-005](https://github.com/alextranwork2025/portolio/issues/4), [PF-006](https://github.com/alextranwork2025/portolio/issues/5) |
+| BR-06 | Download approved CV and open verified contact channel | P0 | [PF-007](https://github.com/alextranwork2025/portolio/issues/9) |
+| BR-07 | VI/EN, responsive and accessible experience | P0 | [PF-008](https://github.com/alextranwork2025/portolio/issues/7), [PF-009](https://github.com/alextranwork2025/portolio/issues/8) |
+| BR-08 | SEO, validation, deployment and rollback | P0 | [PF-009](https://github.com/alextranwork2025/portolio/issues/8), [PF-010](https://github.com/alextranwork2025/portolio/issues/10) |
+| BR-09 | Approved article publishing and privacy-aware metrics | P1 | [PF-011](https://github.com/alextranwork2025/portolio/issues/11) |
+| BR-10 | Sandbox demo and grounded AI assistant | P2 | [PF-012](https://github.com/alextranwork2025/portolio/issues/12) |
+
+## 6. Functional requirements
+FR-01 Home: role, positioning, CTA to projects/case studies, CV and contact.
+FR-02 About: verified work experience timeline, professional summary; Skills: grouped abilities with examples of use.
+FR-03 Projects: list, filter where appropriate, unique slug, project detail with role, problem, contribution and outcome.
+FR-04 Case Studies: browse cases and read a standard detail template; invalid slug returns not found.
+FR-05 CV/contact: approved accessible PDF opens/downloads; clear email action and verified links, with no false submission success.
+FR-06 Language: VI/EN switcher preserves equivalent route; consistent localized UI/content for P0.
+FR-07 Theme and navigation: light/dark, responsive menu, active route or equivalent orientation cue, keyboard operation.
+FR-08 SEO: page metadata, crawl rules, sitemap and valid production URLs.
+
+## 7. Business rules
+BRU-01 Every public claim must be factual and approved. No fabricated metrics or employment details.
+BRU-02 Use anonymized projects/data or simulated examples where approval is absent. Label simulations and proposed outcomes.
+BRU-03 Every public case must include context, problem, role, stakeholders, AS-IS, TO-BE, requirements, business rules, AC, deliverables, outcomes and lessons. If unavailable, mark as unavailable rather than invent.
+BRU-04 CV, contact and external links require owner approval.
+BRU-05 Published slugs unique; missing content must not expose draft or private artifacts. Public repository cannot hold secrets.
+BRU-06 Shared components reused; update registry when new reusable components are approved.
+
+## 8. Non-functional acceptance targets
+- Verified on mobile 360px, tablet 768px and desktop 1440px; no horizontal overflow for P0.
+- Keyboard navigation, meaningful alt text, visible focus, appropriate contrast; manually test representative pages.
+- Lint and build pass; verify no missing P0 route, broken navigation, invalid CV link or unexpected locale behavior.
+- Optimize public assets; record Lighthouse results under defined test conditions (target performance >= 85 mobile and accessibility >= 90, not guaranteed before measurement). Investigate any misses before release.
+- No secrets, confidential documents or user tracking without approval.
+
+## 9. Release gate / UAT
+Owner approves content inventory and all P0 issue AC; at least 3 cases approved; build/lint and UAT evidence attached; preview and production smoke test pass; publish only after explicit owner go-ahead. Record URL, version, known limitations and rollback procedure. Any blocking failure prevents MVP release.
+
+## 10. Open decisions
+- Approved name/brand, professional summary, target audience and final CV version.
+- Approved case selection, anonymization and evidence.
+- Final domain, production host, whether English and Vietnamese CV both available.
+- Approval of scope, performance targets and 4-sprint plan.

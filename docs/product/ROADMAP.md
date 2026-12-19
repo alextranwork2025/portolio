@@ -1,0 +1,14 @@
+# Product Roadmap — proposed
+
+Start date is relative to owner approval. Four weekly sprints, 5–10h/week. Existing code is reused; estimates subject to baseline.
+
+| Stage | Goal / Deliverable | Items | Exit |
+|---|---|---|---|
+| S1 (week 1) | Baseline, content plan, scope | [PF-001](https://github.com/alextranwork2025/portolio/issues/3), [PF-002](https://github.com/alextranwork2025/portolio/issues/1) | Inventory reviewed, scope and public content policy approved |
+| S2 (week 2) | Complete main profile and evidence template | [PF-003](https://github.com/alextranwork2025/portolio/issues/2), [PF-004](https://github.com/alextranwork2025/portolio/issues/6), [PF-005](https://github.com/alextranwork2025/portolio/issues/4) | Core flow and case template reviewed |
+| S3 (week 3) | Publication-ready content and user experience | [PF-006](https://github.com/alextranwork2025/portolio/issues/5), [PF-007](https://github.com/alextranwork2025/portolio/issues/9), [PF-008](https://github.com/alextranwork2025/portolio/issues/7) | Three approved cases; CV/contact, locale and screen tests |
+| S4 (week 4) | Quality and release | [PF-009](https://github.com/alextranwork2025/portolio/issues/8), [PF-010](https://github.com/alextranwork2025/portolio/issues/10) | UAT + owner go-ahead, production smoke test, version tag |
+| v1.1 (after MVP) | Knowledge Hub / measurement | [PF-011](https://github.com/alextranwork2025/portolio/issues/11) | Privacy review and approved content |
+| v2.0 (future) | Interactive demos and AI Portfolio | [PF-012](https://github.com/alextranwork2025/portolio/issues/12) | Separate discovery, budget and security approval |
+
+Dependencies: approved content -> implementation -> validation -> release. S2/S3 can overlap only on independent tasks. If capacity or approvals block P0, extend timeline rather than mark incomplete work done. Review every week; move P1/P2 only with owner decision.

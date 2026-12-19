@@ -1,18 +1,7 @@
 import type { Metadata } from "next";
-import { Lato, Playfair_Display } from "next/font/google";
 import { getBaseUrl } from "@/lib/utils";
 import "./globals.css";
 
-const lato = Lato({
-  variable: "--font-lato",
-  subsets: ["latin"],
-  weight: ["400", "700", "900"],
-});
-
-const playfair = Playfair_Display({
-  variable: "--font-playfair",
-  subsets: ["latin"],
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL(getBaseUrl()),
@@ -28,7 +17,7 @@ export const metadata: Metadata = {
     url: getBaseUrl(),
   },
   twitter: {
-    card: "summary_large_image",
+    card: "summary",
     title: "Alex - Business Analyst",
     description: "Business Analyst portfolio showcasing projects, case studies, business analysis skills and product thinking.",
   },
@@ -36,7 +25,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="vi" className={`${lato.variable} ${playfair.variable}`} suppressHydrationWarning>
+    <html lang="vi"  suppressHydrationWarning>
       <head>
         <script
           dangerouslySetInnerHTML={{
