@@ -48,3 +48,5 @@ Release candidate approved on 2026-12-19; local production-mode lint/build and 3
 
 ## v1.3 — Interactive Portfolio
 [PF-018 #26](https://github.com/alextranwork2025/portolio/issues/26), P1: Payroll Lab with three preset scenarios; validation engine and approval/lock guardrails; localized session log and traceability cards. Preview-only until owner approval. Split from #12; HRM/other demos, authentic authorization, calculation, uploads and AI out of scope. #23 mobile/accessibility and #25 privacy/analytics remain open.
+
+2026-12-19: owner approved Payroll Lab release. Seven state tests, lint/build and local production smoke (36 sitemap URLs) pass. Live smoke and final status tracked in #26. Remaining mobile/accessibility/analytics work is separate (#23/#25).

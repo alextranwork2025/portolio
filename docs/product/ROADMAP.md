@@ -34,3 +34,5 @@ v1.1 production commit 42465bf9 approved and verified (PR #22); PF-015 closed wi
 
 ## v1.3 Interactive Portfolio
 v1.2 production released and verified 19/12/2026, PR #24, commit `a1c604d7`; #11 closed within Knowledge Hub scope. [PF-018 #26](https://github.com/alextranwork2025/portolio/issues/26) implements a focused Payroll Validation Lab (one interactive case + BRD/RTM/UAT). Preview first; owner signs off before publication. Additional HRM/ERP labs after usability evidence; AI discovery remains #12, analytics #25.
+
+- 2026-12-19: v1.3 owner approval received, release gate on; local QA passed. Live deployment evidence tracked in #26 / PR #27. Future lab scope remains subject to discovery.
