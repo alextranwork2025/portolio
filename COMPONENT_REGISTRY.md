@@ -24,3 +24,7 @@ ExperienceGrid now consumes data/experience.ts for summaries and detail links. A
 
 ## v1.1 Sprint 3 reuse
 ExampleDetail retains its route contract and reuses PageContainer, Button, Badge, Icon, Deliverables, and enhanced ProcessDiagram (optional steps and ordered flow variant; default unchanged). CaseArtifact renders responsive decision matrices, traceable rules and Given/When/Then scenarios from localized data/case-artifacts.ts. A local Section wrapper supports case anchor navigation without modifying the shared CaseStudySection used in real project detail.
+
+## v1.1 Sprint 4 reuse
+RootDocument consolidates existing theme bootstrap and font imports for locale-specific server-rendered root layouts and the locale redirect. Navbar, Hero, LanguageSwitcher, ProcessDiagram and About retain existing behavior with contrast corrections. Page metadata is centralized in lib/seo.ts; no new UI library, content tracking, or dependencies.
+ExampleList cards now render on the server; ExampleFilter is the isolated client boundary carrying only localized card nodes and filter state, rather than all bilingual case content. Home without filters uses no ExampleFilter hydration.

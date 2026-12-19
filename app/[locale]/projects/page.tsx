@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/seo";
 import { PageContainer } from "@/components/layout/PageContainer";
 import { SectionTitle } from "@/components/ui/SectionTitle";
 import { ExperienceGrid } from "@/components/project/ExperienceGrid";
@@ -19,3 +20,5 @@ export default async function Page({params}: Props) {
     </section>
   </PageContainer>;
 }
+
+export async function generateMetadata({params}: Props) { const locale=getLocale((await params).locale); return pageMetadata(locale,"/projects",label(locale,"Kinh nghiệm dự án","Project experience"),label(locale,"Các dự án ERP, LMS, quản lý trường đại học và tài sản bệnh viện theo CV công khai.","ERP, LMS, university management and hospital asset management project experience from the public CV.")); }
