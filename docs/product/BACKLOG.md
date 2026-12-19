@@ -31,3 +31,6 @@ GitHub issue remains operational source of status; baseline estimates are not re
 
 ### Sprint 2 refinement
 PF-015 / UX-03: four real project detail pages, shared CV-backed bilingual data, distinct from simulated examples; metadata, sitemap, links, unknown slug regression. Pending PR and owner content approval. No internal file disclosure or fabricated project results.
+
+### Sprint 3 refinement
+PF-015 / UX-04: redesign 3 bilingual simulated case studies; process comparison, illustrative decision/state/evidence table, rule-to-AC traceability, anchors, related case and contact. Validate mobile/tablet/desktop, legacy links and cross-language behavior. Owner UAT before production.

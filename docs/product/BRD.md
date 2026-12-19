@@ -84,3 +84,6 @@ Owner approves content inventory and all P0 issue AC; at least 3 cases approved;
 
 ## 12. v1.1 Sprint 2 — project evidence
 Four CV-backed project detail pages with role, scope, contributions, deliverable types, CV-attributed user scale and delivery stage; VI/EN parity, links from home/project list, next project/contact, valid metadata and sitemap. No actual internal artifacts, independently verified claims or new client identities published. Owner UAT before release.
+
+## 13. v1.1 Sprint 3 — case-study evidence
+Three simulated cases require skim-friendly summary, anchors, AS-IS/TO-BE ordered process diagrams, one illustrative domain-specific decision/state/evidence matrix, business rules with stable IDs, GWT acceptance scenarios linked to rule IDs, deliverables, expected outcomes and next case/contact. VI/EN parity, responsive evidence cards/table, no actual payroll/financial/CV data, no claim of actual implementation. Existing simulation deep links remain available.
