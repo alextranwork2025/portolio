@@ -37,3 +37,11 @@ PF-015 / UX-04: redesign 3 bilingual simulated case studies; process comparison,
 
 ### Sprint 4 refinement
 PF-015 / UX-07/08: SEO metadata, server language, crawl policy (owner approved indexing public pages; PDF noindex), contrast remediation, automated axe and route regression. UX-09 analytics/field measurement deferred until a privacy-reviewed measurement plan; no tracking added.
+
+## v1.2 Knowledge Hub — PF-011 (#11)
+- KH-01/02: server-only article model with visibility gate, listing/filter, detail and TOC; reuse component registry.
+- KH-03: draft Payroll input validation, BRD→UAT traceability, AI-assisted BA in VI/EN, owner explicitly approved all three on 2026-12-19.
+- KH-04: verify draft exclusion in production mode, preview metadata and responsive regression; release only after approval.
+- KH-05: PF-016 user/usability tests and follow-up; KH-06 analytics proposal moved to [PF-017 #25](https://github.com/alextranwork2025/portolio/issues/25) and requires separate privacy approval. Neither is implemented by this feature branch.
+
+Release candidate approved on 2026-12-19; local production-mode lint/build and 34 sitemap URL checks passed. Pending live deployment and browser smoke test.

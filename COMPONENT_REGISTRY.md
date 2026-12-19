@@ -28,3 +28,6 @@ ExampleDetail retains its route contract and reuses PageContainer, Button, Badge
 ## v1.1 Sprint 4 reuse
 RootDocument consolidates existing theme bootstrap and font imports for locale-specific server-rendered root layouts and the locale redirect. Navbar, Hero, LanguageSwitcher, ProcessDiagram and About retain existing behavior with contrast corrections. Page metadata is centralized in lib/seo.ts; no new UI library, content tracking, or dependencies.
 ExampleList cards now render on the server; ExampleFilter is the isolated client boundary carrying only localized card nodes and filter state, rather than all bilingual case content. Home without filters uses no ExampleFilter hydration.
+
+## v1.2 Knowledge Hub reuse
+Reuse PageContainer, Container, SectionTitle, Button, Badge, Icon, ExampleFilter, Navbar, ArticlesSection and existing article routes. ArticlesSection/ArticleGrid render only visible localized card data server-side; detail uses an anchor sidebar and related links. data/articles.ts is server-only with explicit draft/published state, date and related records. Navigation and homepage omit Knowledge Hub until at least one visible article. Preview shows clearly labeled drafts; production only published entries and sitemap only published routes.

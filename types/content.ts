@@ -24,11 +24,22 @@ export type CaseStudy = {
   businessRules: LocalizedValue[]; acceptanceCriteria: LocalizedValue[]; impact: LocalizedValue[];
 };
 
-export type Article = {
-  slug: string; title: LocalizedValue; category: LocalizedValue; description: LocalizedValue;
-  date: string; readingTime: LocalizedValue; cover: string;
-  sections: { heading: LocalizedValue; body: LocalizedValue[] }[];
+export type ArticleSection = {
+  id: string;
+  heading: LocalizedText;
+  body: LocalizedText[];
+  checklist?: LocalizedText[];
 };
+export type Article = {
+  slug: string;
+  category: LocalizedText;
+  title: LocalizedText;
+  description: LocalizedText;
+  tags: string[];
+  sections: ArticleSection[];
+  relatedCase: string;
+  relatedProject?: string;
+} & ({ status: "draft"; publishedOn: null } | { status: "published"; publishedOn: string });
 
 export type SkillGroup = {
   title: LocalizedValue; description: LocalizedValue;

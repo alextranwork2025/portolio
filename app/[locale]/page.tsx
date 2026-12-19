@@ -1,3 +1,4 @@
+import { ArticlesSection } from "@/components/sections/Articles";
 import { pageMetadata } from "@/lib/seo";
 import { ContactCTA } from "@/components/sections/ContactCTA";
 import { Hero } from "@/components/sections/Hero";
@@ -24,6 +25,7 @@ export default async function Home({params}: Props) {
       <Container><SectionTitle title={l("Case Study nghiệp vụ","Business analysis case studies")} description={l("Ba bài toán mô phỏng thể hiện cách phân tích quy trình, yêu cầu và tiêu chí nghiệm thu; không phải kết quả triển khai thực tế.","Three simulated scenarios demonstrating process analysis, requirements and acceptance criteria; not production outcomes.")}/><div className="mt-6"><ExampleList locale={locale} kind="case-studies" showFilters={false}/></div><div className="mt-6"><Button href={withLocale(locale,"/case-studies")} variant="secondary">{l("Tất cả Case Study","All case studies")}</Button></div></Container>
     </section>
     <section className="py-10 sm:py-14"><Container><SectionTitle title={l("Kinh nghiệm & kỹ năng","Experience & skills")} description={l("Nền tảng phân tích nghiệp vụ, kiểm thử và phát triển phần mềm hỗ trợ tôi kết nối yêu cầu với triển khai.","A background in business analysis, testing and software development helps me connect requirements to delivery.")}/><div className="mt-5 flex flex-wrap gap-3"><Button href={withLocale(locale,"/about")} variant="secondary">{l("Hồ sơ nghề nghiệp","Professional profile")}</Button><Button href={withLocale(locale,"/skills")} variant="secondary">{l("Xem kỹ năng","Explore skills")}</Button></div></Container></section>
+    <ArticlesSection locale={locale}/>
     <ContactCTA locale={locale}/>
   </>;
 }
