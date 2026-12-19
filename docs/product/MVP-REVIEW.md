@@ -4,6 +4,6 @@ Baseline: 2026-12-19. Owner-provided CV used to replace placeholder identity and
 
 Reuse: Navbar, Footer, Hero, Button, Badge, PageContainer, SectionTitle, Container, CaseStudySection. ExampleList and ExampleDetail provide bilingual shared rendering and filtering.
 
-Validation: npm ci using original repository lockfile, npm run lint, npm run build — passed. Browser smoke and release verification tracked separately. No new runtime dependencies. No production promotion; pending owner UAT and approval of content, especially simulated examples and the public CV.
+Validation: npm ci using original repository lockfile, npm run lint, npm run build — passed. Browser smoke passed; see [UAT-MVP.md](UAT-MVP.md). Release verification remains pending. No new runtime dependencies. No production promotion; pending owner UAT and approval of content, especially simulated examples and the public CV.
 
 Release gate: confirm all P0 issues, preview UI, accessibility/SEO, approved domain, then review and merge. Do not tag v1.0.0 or close all P0 until accepted.
