@@ -10,12 +10,12 @@ import { cn } from "@/lib/utils";
 import { createTranslator, withLocale } from "@/lib/i18n";
 import type { Locale } from "@/types/content";
 
-export function Navbar({ locale }: { locale: Locale }) {
+export function Navbar({ locale, showArticles = false }: { locale: Locale; showArticles?: boolean }) {
   const pathname = usePathname();
   const [openPath, setOpenPath] = useState<string | null>(null);
   const open = openPath === pathname;
   const t = createTranslator(locale);
-  const links = ["projects", "caseStudies", "about", "skills", "contact"] as const;
+  const links = (["projects", "caseStudies", "articles", "about", "skills", "contact"] as const).filter(item => item !== "articles" || showArticles);
   function toggleTheme() {
     const next = !document.documentElement.classList.contains("dark");
     document.documentElement.classList.toggle("dark", next);

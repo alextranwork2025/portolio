@@ -37,3 +37,9 @@ PF-015 / UX-04: redesign 3 bilingual simulated case studies; process comparison,
 
 ### Sprint 4 refinement
 PF-015 / UX-07/08: SEO metadata, server language, crawl policy (owner approved indexing public pages; PDF noindex), contrast remediation, automated axe and route regression. UX-09 analytics/field measurement deferred until a privacy-reviewed measurement plan; no tracking added.
+
+## v1.2 Knowledge Hub — PF-011 (#11)
+- KH-01/02: server-only article model with visibility gate, listing/filter, detail and TOC; reuse component registry.
+- KH-03: draft Payroll input validation, BRD→UAT traceability, AI-assisted BA in VI/EN, awaiting explicit content signoff.
+- KH-04: verify draft exclusion in production mode, preview metadata and responsive regression; release only after approval.
+- KH-05: PF-016 user/usability tests and follow-up; KH-06 analytics proposal requires separate privacy approval. Neither is implemented by this feature branch.

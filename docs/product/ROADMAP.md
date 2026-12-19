@@ -26,3 +26,6 @@ Knowledge Hub moves after UX refinement; earlier baseline roadmap remains histor
 - Sprint 2 project detail pages: four CV-backed experience entries on a separate branch, pending preview and owner content acceptance. Sprint 3 artifacts remain separate.
 - Sprint 2 approved via continuation, PR #20 merged. Sprint 3 case evidence implemented on separate branch for UAT; final quality/accessibility and measurement remain Sprint 4.
 - Sprint 3 owner-approved; PR #21 merged and production deployed. Sprint 4 quality changes and crawl policy approved for public portfolio, excluding PDF index; analytics remains separate. Preview UAT and production verification required to close v1.1.
+
+## v1.2 Knowledge Hub
+v1.1 production commit 42465bf9 approved and verified (PR #22); PF-015 closed with deferred work in #23. PF-011 v1.2: implement bilingual reviewable draft articles and Knowledge Hub UI on feature branch, owner approves individual article publication before editing publication status, run release QA, then merge. Analytics remains gated; CMS later.
