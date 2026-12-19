@@ -1,3 +1,5 @@
+import { isArtifactLibraryPublished } from "@/lib/artifact/visibility";
+import { artifactSlugs } from "@/lib/artifact/catalog";
 import { isPayrollLabPublished } from "@/lib/demo/visibility";
 import { getPublishedArticles } from "@/data/articles";
 import type { MetadataRoute } from "next";
@@ -8,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const base=getBaseUrl();
   const routes=["","/about","/skills","/projects","/case-studies","/contact",...experienceSlugs.map(s=>`/projects/${s}`),...exampleSlugs.map(s=>`/case-studies/${s}`)];
   if(isPayrollLabPublished())routes.push("/case-studies/payroll-validation/demo");
+  if(isArtifactLibraryPublished())routes.push("/artifacts",...artifactSlugs.map(s=>`/artifacts/${s}`));
   const published=getPublishedArticles();
   if(published.length)routes.push("/articles",...published.map(a=>`/articles/${a.slug}`));
   return ["vi","en"].flatMap(locale=>routes.map(route=>({url:`${base}/${locale}${route}`,alternates:{languages:{vi:`${base}/vi${route}`,en:`${base}/en${route}`}}})));

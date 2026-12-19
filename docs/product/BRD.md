@@ -98,3 +98,28 @@ Enable bilingual article listing, topic filters, accessible detail reading layou
 Goal GOAL-01: demonstrate testable payroll input controls, not actual payroll calculation. Synthetic, fixed period/source, three scenario presets (mixed, warning, clean). REQ-01/BR-01/AC-01: report duplicate employee business key and remove only duplicate after validation. REQ-02/BR-02/AC-02: detect mismatched attendance, correction invalidates validation/approval; block locking until current validation is clean and approved. REQ-03/BR-03/AC-03: locked dataset cannot be directly edited. LAB-REQ-01/LAB-W01/LAB-AC-01: warning requires acknowledgement before approval; extension of case rules. Reset clears page memory only. Demo shows session event log and simulated approval, not immutable audit or real access control. BR-04/AC-04 precision, upload, calculation, actual RBAC, backend, post-lock adjustments, other modules, AI and analytics out of scope. Reuse existing portfolio components and locale-aware nested case route. Preview only until approval; production returns 404, hides CTA and excludes sitemap. Require tests, lint/build, UI review and owner approval before publication.
 
 Release decision (2026-12-19): owner approved publication of Payroll Lab. Both locales become public and sitemap-indexable per existing crawl policy; CV remains noindex. No new data collection. Any later demo requires its own scope and approval.
+
+## 17. v1.4 — BA Artifact Library (PF-019 / #29)
+**Status:** roadmap approved 2026-12-19; examples pending owner publication approval. Objective: let recruiters assess BA deliverables quickly and let BA practitioners inspect/edit a coherent fictional worked example rather than only read a skill list. Success criteria: every sample has meaningful content in VI and EN, traceable examples, discoverability and matching downloads. No measured conversion claims.
+
+### Stakeholders and scope
+- Owner (Alex): validates content and publication. Recruiter/hiring manager: reviews evidence. BA practitioner: studies and adapts sample. No account required.
+- Ten documents: BRD, SRS, business process (textual BPMN-inspired model), business rules, logical ERD, user stories/AC, RTM, UAT, CR, user guide. Fictional Payroll Lab scenario; no real payroll calculation, client records, credentials, internal methodology or asserted delivery outcomes. Proposed CR not implemented; sample UAT actual result left unrecorded.
+
+### Requirements and acceptance
+| ID | Requirement | Acceptance |
+|---|---|---|
+| AL-01 | Discover artifact | Localized catalog of ten items; combined category + case/diacritic-insensitive search; result count, reset and empty state. |
+| AL-02 | Read and download | Stable locale/slug URLs; detail heading, readable sections, navigation, related links; UTF-8 .md attachment with same localized detail data; unknown slugs 404. |
+| AL-03 | Credible evidence | Preserved links between REQ/FR/BR/AC/UAT; sample label, scope/limitations and Payroll Lab link in page and download. |
+| AL-04 | Publication controls | Preview/dev show clearly labeled drafts/noindex; production before approval returns 404 on catalog/detail/download, hides CTAs/nav, excludes sitemap. After approval, separate release changes gate; existing crawl/CV policy unchanged. Public repo is not private storage; only public-safe fictional content may be committed. |
+| AL-05 | Quality | Responsive detail tables/cards, keyboard-accessible controls and focus, semantic headings, locale consistency, no new packages or tracking; test data integrity and HTTP/SEO/regression in both modes; owner UAT and live Vercel check before release. |
+
+### Boundaries and dependencies
+Reuse existing locale-aware routes, layout, SEO, visual system and Payroll Lab case context. Content maintained as typed data; metadata/navigation reflect visibility. Markdown is editable; no PDF/DOCX, formal BPMN XML, database schema/migration, uploads, back office, actual access control, analytics, payments or AI assistant. No external data collection. Preview is not a confidentiality boundary for public GitHub drafts.
+
+### Definition of done
+All ten examples reviewed in two locales; consistent cross-references and downloadable content; automated tests and lint/build pass; visual/mobile/keyboard UAT completed; production gate explicitly changed only after owner approval; deployment and live smoke checked; issue/roadmap updated. Rollback: disable library visibility or revert release commit.
+
+### Release decision — 2026-12-19
+Owner approved v1.4 publication of all ten fictional bilingual artifacts. Publication gate enabled; index public catalog/detail pages; all Markdown downloads remain noindex. Existing CV noindex and no tracking retained. Automated production smoke and unit tests passed; live verification and browser usability follow-up tracked separately in #29 and #23.
