@@ -1,5 +1,10 @@
 import type { Metadata } from "next";
 import { getBaseUrl } from "@/lib/utils";
+import "@fontsource/be-vietnam-pro/400.css";
+import "@fontsource/be-vietnam-pro/500.css";
+import "@fontsource/be-vietnam-pro/600.css";
+import "@fontsource/be-vietnam-pro/700.css";
+import "@fontsource-variable/noto-serif/wght.css";
 import "./globals.css";
 
 
