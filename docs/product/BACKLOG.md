@@ -56,10 +56,12 @@ Roadmap approved 2026-12-19. Operational tracking: [PF-019 #29](https://github.c
 
 | Item | Priority | Story / acceptance | Status |
 |---|---|---|---|
-| AL-01 | P1 | As a recruiter, browse 10 bilingual worked samples, filter by category and search without Vietnamese diacritics; reset and empty results are clear. | Implemented; preview UAT pending |
-| AL-02 | P1 | As a BA, open each detail, navigate sections, download matching localized UTF-8 Markdown, follow related artifacts and Payroll Lab case. | Implemented; preview UAT pending |
-| AL-03 | P1 | As owner, review all 10 fictional samples; trace requirement, rule, AC and UAT identifiers consistently. No client information or claimed UAT results. | Content drafted; owner review pending |
-| AL-04 | P0 | As owner, keep pending library preview-only: production hides navigation, listing and case links; returns 404 for all library routes and downloads; excludes sitemap. | Implemented; release gate closed |
-| AL-05 | P1 | As owner, run automated regression, locale/download/visibility tests, responsive and keyboard review, and confirm Vercel preview before separate release approval. | QA/review in progress |
+| AL-01 | P1 | As a recruiter, browse 10 bilingual worked samples, filter by category and search without Vietnamese diacritics; reset and empty results are clear. | Implemented; automated checks passed |
+| AL-02 | P1 | As a BA, open each detail, navigate sections, download matching localized UTF-8 Markdown, follow related artifacts and Payroll Lab case. | Implemented; automated checks passed |
+| AL-03 | P1 | As owner, review all 10 fictional samples; trace requirement, rule, AC and UAT identifiers consistently. No client information or claimed UAT results. | Owner-approved 2026-12-19 |
+| AL-04 | P0 | As owner, keep pending library preview-only: production hides navigation, listing and case links; returns 404 for all library routes and downloads; excludes sitemap. | Owner-approved gate enabled; production checks passed |
+| AL-05 | P1 | As owner, run automated regression, locale/download/visibility tests, responsive and keyboard review, and confirm Vercel preview before separate release approval. | 12/12 unit, lint/build, 107 production HTTP checks passed; live/browser QA follow-up |
 
 Not in scope: PDF/DOCX export, uploads, CMS, paid downloads, authentication, tracking, real-company records, AI assistant. No new dependencies.
+
+Release approval received 2026-12-19; PR #30 is the release vehicle. Mobile/keyboard visual follow-up remains tracked under #23; no fabricated UAT results.

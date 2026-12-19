@@ -40,7 +40,7 @@ v1.2 production released and verified 19/12/2026, PR #24, commit `a1c604d7`; #11
 ## Approved direction — v1.4 onward (2026-12-19)
 | Version | Outcome | Status / exit |
 |---|---|---|
-| v1.4 BA Artifact Library | 10 bilingual worked samples, search/filter, detail, editable Markdown downloads, connected Payroll Lab evidence | In implementation on PF-019 #29; preview, owner content sign-off, QA, then release |
+| v1.4 BA Artifact Library | 10 bilingual worked samples, search/filter, detail, editable Markdown downloads, connected Payroll Lab evidence | Owner approved; release candidate passed automated production QA; PR #30 / #29 for live verification |
 | v1.5 Interactive Demo Center | Curated entry to interactive demos; discover next HRM/ERP scenario | Proposed next after v1.4; scope separately |
 | v1.6 BA Methodology | Explain practical BA lifecycle and techniques with traceable examples | Planned; validate audience and scope |
 | v1.7 Professional Services | Clearly scoped profile/services and contact journey | Planned; owner approves service claims |

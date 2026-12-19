@@ -120,3 +120,6 @@ Reuse existing locale-aware routes, layout, SEO, visual system and Payroll Lab c
 
 ### Definition of done
 All ten examples reviewed in two locales; consistent cross-references and downloadable content; automated tests and lint/build pass; visual/mobile/keyboard UAT completed; production gate explicitly changed only after owner approval; deployment and live smoke checked; issue/roadmap updated. Rollback: disable library visibility or revert release commit.
+
+### Release decision — 2026-12-19
+Owner approved v1.4 publication of all ten fictional bilingual artifacts. Publication gate enabled; index public catalog/detail pages; all Markdown downloads remain noindex. Existing CV noindex and no tracking retained. Automated production smoke and unit tests passed; live verification and browser usability follow-up tracked separately in #29 and #23.
