@@ -1,15 +1,15 @@
 import type { LinkItem } from "@/types/content";
 
 export const profile = {
-  name: "Alex Nguyen",
+  name: "Trần Việt Anh",
   shortName: "Alex.",
   role: "Business Analyst",
-  location: "Ho Chi Minh City, Vietnam",
-  experience: "4+ years",
+  location: "Hanoi, Vietnam",
+  experience: "2.5+ years",
   focus: "AI-powered Business Analysis and digital transformation",
-  email: "alex.nguyen@example.com",
-  linkedin: "https://www.linkedin.com",
-  github: "https://github.com",
+  email: "alextran.work2025@gmail.com",
+  linkedin: "",
+  github: "https://github.com/alextranwork2025",
   headline: "Turning Business Problems into Clear Digital Solutions.",
   intro:
     "I bridge the gap between business needs and technology, turning complex requirements into clear, actionable solutions. My work combines structured discovery, stakeholder alignment, and product thinking so teams can build the right thing with less ambiguity.",

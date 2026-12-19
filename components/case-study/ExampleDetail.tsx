@@ -1,0 +1,10 @@
+import { PageContainer } from "@/components/layout/PageContainer";
+import { CaseStudySection } from "@/components/case-study/CaseStudySection";
+import { Badge } from "@/components/ui/Badge";
+import { Button } from "@/components/ui/Button";
+import { getExamples,label } from "@/data/mvp";
+import { withLocale } from "@/lib/i18n";
+import type { Locale } from "@/types/content";
+type Item=ReturnType<typeof getExamples>[number];
+export function ExampleDetail({locale,item,kind}:{locale:Locale;item:Item;kind:string}){const l=(vi:string,en:string)=>label(locale,vi,en);const sections:[string,string|string[]][]=[[l("Bối cảnh","Context"),item.context],[l("Vấn đề","Business problem"),item.problem],[l("Vai trò phân tích","Analysis role"),item.role],[l("Các bên liên quan","Stakeholders"),item.stakeholders],[l("Quy trình hiện tại","AS-IS"),item.asIs],[l("Quy trình đề xuất","TO-BE"),item.toBe],[l("Yêu cầu","Requirements"),item.requirements],[l("Quy tắc nghiệp vụ","Business rules"),item.rules],[l("Tiêu chí nghiệm thu","Acceptance criteria"),item.ac],[l("Sản phẩm phân tích","Proposed deliverables"),item.deliverables],[l("Tác động kỳ vọng","Expected impact"),item.impact],[l("Bài học","Lessons"),item.lesson]];
+return <PageContainer><Button href={withLocale(locale,`/${kind}`)} variant="secondary">{l("Quay lại danh sách","Back to list")}</Button><header className="mt-8 max-w-4xl"><div className="flex flex-wrap gap-2"><Badge>{item.domain}</Badge><Badge>{l("Case Study mô phỏng","Simulated case study")}</Badge></div><h1 className="mt-5 font-serif text-4xl leading-tight sm:text-6xl">{item.title}</h1><p className="mt-5 text-lg leading-8 text-neutral-600 dark:text-neutral-400">{item.summary}</p></header><div className="mt-10 rounded-2xl border border-neutral-200 bg-white p-5 dark:border-neutral-800 dark:bg-neutral-950 sm:p-8">{sections.map(([title,value])=><CaseStudySection key={title} title={title}>{Array.isArray(value)?<ol className="list-decimal space-y-2 pl-5 leading-7">{value.map(v=><li key={v}>{v}</li>)}</ol>:<p className="leading-8">{value}</p>}</CaseStudySection>)}</div></PageContainer>;}

@@ -3,6 +3,8 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
+  --font-lato: Arial, Helvetica, sans-serif;
+  --font-playfair: Georgia, "Times New Roman", serif;
   --background: #f8f8f6;
   --foreground: #171717;
   --muted: #6b6b6b;
@@ -81,3 +83,5 @@ a {
     transition-duration: 1ms !important;
   }
 }
+
+:where(a,button,input,textarea):focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }

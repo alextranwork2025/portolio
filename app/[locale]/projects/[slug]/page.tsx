@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
-import { PageContainer } from "@/components/layout/PageContainer";
-import { Badge } from "@/components/ui/Badge";
-import { projects } from "@/data/projects";
-type Props = { params: Promise<{ locale: string; slug: string }> };
-export default async function ProjectPage({ params }: Props) { const { slug } = await params; const project = projects.find((item) => item.slug === slug); if (!project) notFound(); const sections = [["Overview", project.overview], ["Business Context", project.businessContext], ["Problem", project.problem], ["Users", project.users], ["My Role", project.contribution], ["Discovery", project.discovery], ["Analysis", project.analysis], ["Solution", project.solution], ["Outcome", project.outcome], ["Lessons Learned", project.lessons]] as const; return <PageContainer><header className="max-w-4xl"><Badge>{project.industry}</Badge><h1 className="mt-6 font-serif text-4xl text-neutral-950 dark:text-neutral-50 sm:text-6xl">{project.title}</h1><p className="mt-5 text-lg leading-8 text-neutral-600 dark:text-neutral-400">{project.description}</p></header><div className="mt-12 rounded-2xl border border-neutral-200 bg-white dark:border-neutral-800 dark:bg-neutral-950">{sections.map(([title, value]) => <section key={title} className="grid gap-4 border-b border-neutral-200 p-6 last:border-b-0 dark:border-neutral-800 lg:grid-cols-[260px_1fr]"><h2 className="font-serif text-2xl text-neutral-950 dark:text-neutral-50">{title}</h2>{Array.isArray(value) ? <div className="flex flex-wrap gap-2">{value.map((item) => <Badge key={item}>{item}</Badge>)}</div> : <p className="leading-8 text-neutral-600 dark:text-neutral-400">{value}</p>}</section>)}</div></PageContainer>; }
+import { ExampleDetail } from "@/components/case-study/ExampleDetail";
+import { getExamples } from "@/data/mvp";
+import { getLocale } from "@/lib/i18n";
+type Props={params:Promise<{locale:string;slug:string}>};
+export async function generateMetadata({params}:Props){const p=await params;const locale=getLocale(p.locale);const item=getExamples(locale).find(x=>x.slug===p.slug);return item?{title:item.title,description:item.summary,alternates:{canonical:`/${locale}/projects/${item.slug}`,languages:{vi:`/vi/projects/${item.slug}`,en:`/en/projects/${item.slug}`}}}:{};}
+export default async function Page({params}:Props){const p=await params;const locale=getLocale(p.locale);const item=getExamples(locale).find(x=>x.slug===p.slug);if(!item)notFound();return <ExampleDetail locale={locale} item={item} kind="projects"/>;}
