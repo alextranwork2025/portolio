@@ -12,3 +12,11 @@ Start date is relative to owner approval. Four weekly sprints, 5–10h/week. Exi
 | v2.0 (future) | Interactive demos and AI Portfolio | [PF-012](https://github.com/alextranwork2025/portolio/issues/12) | Separate discovery, budget and security approval |
 
 Dependencies: approved content -> implementation -> validation -> release. S2/S3 can overlap only on independent tasks. If capacity or approvals block P0, extend timeline rather than mark incomplete work done. Review every week; move P1/P2 only with owner decision.
+
+## v1.1 UX Optimization — proposed refinement (PF-015)
+1. Sprint 1: compact Home, project/case separation, mobile and navigation, CV preview. Preview UAT, no production merge until owner approval.
+2. Sprint 2: deepen actual project descriptions after approval of publishable material.
+3. Sprint 3: case study artifacts (clearly marked simulations where applicable).
+4. Sprint 4: full accessibility, QA and release validation; measurement only after privacy review.
+
+Knowledge Hub moves after UX refinement; earlier baseline roadmap remains historical.

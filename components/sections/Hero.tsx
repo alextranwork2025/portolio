@@ -1,8 +1,35 @@
-import Image from "next/image";
 import { Button } from "@/components/ui/Button";
-import { Badge } from "@/components/ui/Badge";
 import { Icon } from "@/components/ui/Icon";
+import { Container } from "@/components/ui/Container";
 import { profile } from "@/data/profile";
-import { createTranslator, withLocale } from "@/lib/i18n";
+import { label } from "@/data/mvp";
+import { withLocale } from "@/lib/i18n";
 import type { Locale } from "@/types/content";
-export function Hero({ locale }: { locale: Locale }) { const t = createTranslator(locale); return <section className="overflow-hidden border-b border-neutral-200 dark:border-neutral-800"><div className="mx-auto grid min-h-[calc(100svh-4rem)] w-full max-w-7xl items-center gap-10 px-5 py-16 sm:px-8 lg:grid-cols-[1.05fr_0.95fr] lg:py-20"><div className="animate-in"><Badge>{t("hero.eyebrow")}</Badge><h1 className="mt-6 max-w-4xl font-serif text-5xl leading-[1.05] text-neutral-950 dark:text-neutral-50 sm:text-6xl lg:text-7xl">{t("hero.title")}</h1><p className="mt-6 max-w-2xl text-lg leading-8 text-neutral-600 dark:text-neutral-400">{t("hero.description")}</p><div className="mt-8 flex flex-col gap-3 sm:flex-row"><Button href={withLocale(locale, "/projects")}>{t("hero.primaryCta")}</Button><Button href={withLocale(locale, "/about")} variant="secondary">{t("hero.secondaryCta")}</Button><a className="inline-flex min-h-11 items-center justify-center rounded-xl border border-neutral-300 px-5 py-2.5 text-sm font-semibold dark:border-neutral-700" href="/cv-tran-viet-anh.pdf" download>{locale==="vi"?"Tải CV":"Download CV"}</a></div><dl className="mt-10 grid max-w-3xl gap-4 sm:grid-cols-2 lg:grid-cols-4">{[[t("hero.name"), profile.name], [t("hero.location"), locale==="vi"?"Hà Nội, Việt Nam":"Hanoi, Vietnam"], [t("hero.experience"), locale==="vi"?"2,5+ năm":"2.5+ years"], [t("hero.focus"), locale==="vi"?"ERP · HRM · Payroll · AI":"ERP · HRM · Payroll · AI"]].map(([label, value]) => <div key={label} className="border-l border-neutral-200 pl-4 dark:border-neutral-800"><dt className="text-xs font-semibold uppercase tracking-[0.16em] text-neutral-500">{label}</dt><dd className="mt-2 text-sm font-medium text-neutral-950 dark:text-neutral-50">{value}</dd></div>)}</dl></div><div className="relative animate-in-delay"><Image src="/images/ba-flow.svg" alt="" width={760} height={620} priority className="h-auto w-full" /><div className="absolute bottom-6 left-6 right-6 rounded-2xl border border-neutral-200 bg-white/90 p-5 shadow-sm backdrop-blur dark:border-neutral-800 dark:bg-neutral-950/90"><div className="flex items-center gap-3"><span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[var(--accent-soft)] text-[var(--accent)]"><Icon name="spark" /></span><div><p className="text-sm font-semibold text-neutral-950 dark:text-neutral-50">{t("hero.visualTitle")}</p><p className="mt-1 text-xs text-neutral-600 dark:text-neutral-400">{t("hero.visualText")}</p></div></div></div></div></div></section>; }
+
+export function Hero({ locale }: { locale: Locale }) {
+  const l = (vi: string, en: string) => label(locale, vi, en);
+  return <section className="border-b border-neutral-200 dark:border-neutral-800">
+    <Container className="grid items-center gap-7 py-9 sm:py-14 lg:grid-cols-[1.25fr_0.75fr] lg:gap-16 lg:py-16">
+      <div>
+        <p className="text-sm font-semibold text-[var(--accent)]">{l("Business Analyst · Hà Nội, Việt Nam", "Business Analyst · Hanoi, Vietnam")}</p>
+        <h1 className="mt-3 font-serif text-4xl leading-tight tracking-tight sm:text-6xl lg:text-7xl">{profile.name}</h1>
+        <p className="mt-4 max-w-xl text-base leading-7 text-neutral-600 dark:text-neutral-300 sm:text-lg sm:leading-8">{l("Tôi phân tích nghiệp vụ và thiết kế giải pháp cho hệ thống ERP, HRM, Payroll và các sản phẩm số.", "I analyze business needs and design solutions for ERP, HRM, payroll and digital products.")}</p>
+        <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm font-medium">
+          <span className="font-semibold">{l("2,5+ năm kinh nghiệm", "2.5+ years of experience")}</span><span className="text-neutral-500 dark:text-neutral-400">BRD · SRS · UAT</span>
+        </div>
+        <div className="mt-6 grid grid-cols-2 gap-3 sm:flex sm:flex-wrap">
+          <Button href={withLocale(locale, "/projects")} className="gap-2">{l("Xem dự án", "View projects")}<Icon name="arrow" className="h-4 w-4"/></Button>
+          <a className="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl border border-neutral-300 px-3 py-2.5 text-center text-sm font-semibold transition hover:border-neutral-950 dark:border-neutral-700 dark:hover:border-neutral-50" href="/cv-tran-viet-anh.pdf" download><Icon name="document" className="h-4 w-4 shrink-0"/>{l("Tải CV", "Download CV")}</a>
+        </div>
+        <a className="mt-3 inline-flex min-h-11 items-center text-sm font-medium text-[var(--accent)] underline" href="/cv-tran-viet-anh.pdf" target="_blank" rel="noopener noreferrer">{l("Xem trước CV (PDF tiếng Việt)", "Preview CV (Vietnamese PDF)")}</a>
+      </div>
+      <aside aria-label={l("Năng lực chuyên môn", "Core expertise")} className="grid gap-0 rounded-2xl border border-neutral-200 bg-white px-5 dark:border-neutral-800 dark:bg-neutral-950 sm:px-6">
+        {[
+          { icon: "layers", title: l("Phân tích nghiệp vụ", "Business analysis"), text: l("Khảo sát yêu cầu, luồng nghiệp vụ, business rules", "Requirements, business processes and business rules") },
+          { icon: "document", title: l("Đặc tả & thiết kế", "Specifications & design"), text: l("BRD, SRS, ERD, prototype", "BRD, SRS, ERD and prototypes") },
+          { icon: "briefcase", title: l("Phối hợp triển khai", "Delivery collaboration"), text: l("Backlog, UAT và hỗ trợ Go-live", "Backlog, UAT and Go-live support") },
+        ].map((item, index) => <div key={item.title} className={`flex items-start gap-3 py-4 ${index ? "border-t border-neutral-200 dark:border-neutral-800" : ""}`}><span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[var(--accent-soft)] text-[var(--accent)]"><Icon name={item.icon as "layers" | "document" | "briefcase"} className="h-4 w-4"/></span><div><p className="text-sm font-semibold">{item.title}</p><p className="mt-1 text-xs leading-5 text-neutral-600 dark:text-neutral-400 sm:text-sm">{item.text}</p></div></div>)}
+      </aside>
+    </Container>
+  </section>;
+}

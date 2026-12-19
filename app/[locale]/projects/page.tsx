@@ -1,7 +1,21 @@
 import { PageContainer } from "@/components/layout/PageContainer";
 import { SectionTitle } from "@/components/ui/SectionTitle";
-import { ExampleList } from "@/components/project/ExampleList";
-import { getLocale } from "@/lib/i18n";
+import { ExperienceGrid } from "@/components/project/ExperienceGrid";
+import { Button } from "@/components/ui/Button";
+import { getLocale, withLocale } from "@/lib/i18n";
 import { label } from "@/data/mvp";
-type Props={params:Promise<{locale:string}>};
-export default async function Page({params}:Props){const locale=getLocale((await params).locale);return <PageContainer><SectionTitle as="h1" eyebrow="Portfolio" title={label(locale,"Dự án minh họa","Selected concept projects")} description={label(locale,"Ba bài toán giả lập thể hiện phương pháp phân tích; không phải kết quả triển khai thực tế.","Three simulated scenarios demonstrating analysis methods; not claims of production outcomes.")}/><h2 className="mt-10 font-serif text-3xl">{label(locale,"Kinh nghiệm dự án (theo CV)","Project experience (per CV)")}</h2><div className="mt-5 grid gap-4 md:grid-cols-2">{[["ERP / Lexora",label(locale,"Phân tích 5 phân hệ: HRM, Payroll, CRM, Project và danh mục. BRD, SRS, CRD, phân tích luồng dữ liệu và prototype. Giai đoạn UAT theo CV.","Analyzed five ERP modules: HRM, Payroll, CRM, Projects and shared catalogs. BRD, SRS, CRD, data flows and prototypes. UAT stage per CV.")],["Enterprise LMS",label(locale,"Hỗ trợ UAT, đặc tả thay đổi hồ sơ học viên và khóa học.","Supported UAT and change requirements for learner profiles and courses.")],["University Management",label(locale,"Khảo sát, SRS, ERD, prototype, backlog, chuyển đổi dữ liệu và hỗ trợ Go-live.","Discovery, SRS, ERD, prototypes, backlog, data migration and Go-live support.")],["Hospital Asset Management",label(locale,"Khảo sát nhu cầu quản lý kho và tài sản, SRS, ERD, prototype, Test Case; hệ thống đã Go-live theo CV.","Requirements for inventory and asset management, SRS, ERD, prototypes and test cases; live per CV.")]].map(([name,desc])=><article key={name} className="rounded-2xl border border-neutral-200 p-6 dark:border-neutral-800"><h3 className="font-serif text-xl">{name}</h3><p className="mt-3 leading-7 text-neutral-600 dark:text-neutral-400">{desc}</p></article>)}</div><h2 className="mt-12 font-serif text-3xl">{label(locale,"Dự án minh họa","Illustrative projects")}</h2><div className="mt-6"><ExampleList locale={locale} kind="projects"/></div></PageContainer>;}
+
+type Props = { params: Promise<{locale:string}> };
+export default async function Page({params}: Props) {
+  const locale = getLocale((await params).locale);
+  const l = (vi:string,en:string) => label(locale,vi,en);
+  return <PageContainer>
+    <SectionTitle as="h1" title={l("Kinh nghiệm dự án","Project experience")} description={l("Các hệ thống tôi đã tham gia và đóng góp, theo hồ sơ nghề nghiệp.","Systems I contributed to, as documented in my professional profile.")}/>
+    <div className="mt-8"><ExperienceGrid locale={locale}/></div>
+    <section className="mt-10 rounded-2xl border border-neutral-200 bg-white p-6 dark:border-neutral-800 dark:bg-neutral-950 sm:p-8">
+      <h2 className="font-serif text-2xl">{l("Tìm hiểu cách tôi phân tích","Explore my analysis approach")}</h2>
+      <p className="mt-3 max-w-2xl text-sm leading-7 text-neutral-600 dark:text-neutral-400">{l("Case Study là các bài toán mô phỏng riêng biệt, minh họa phương pháp làm việc; không phải tài liệu nội bộ hoặc kết quả của các dự án trên.","Case studies are separate simulated scenarios showing my working methods; they are not internal deliverables or outcomes of the above projects.")}</p>
+      <Button className="mt-5" href={withLocale(locale,"/case-studies")} variant="secondary">{l("Xem Case Study","View case studies")}</Button>
+    </section>
+  </PageContainer>;
+}

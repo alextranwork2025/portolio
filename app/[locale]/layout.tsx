@@ -15,5 +15,5 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function LocaleLayout({ children, params }: Props) {
   const { locale: value } = await params;
   if (!isLocale(value)) notFound();
-  return <><Navbar locale={value} /><main className="flex-1" lang={value}>{children}</main><Footer locale={value} /></>;
+  return <><Navbar locale={value} /><main id="main-content" tabIndex={-1} className="flex-1 scroll-mt-20" lang={value}>{children}</main><Footer locale={value} /></>;
 }

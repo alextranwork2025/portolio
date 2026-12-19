@@ -74,3 +74,10 @@ Owner approves content inventory and all P0 issue AC; at least 3 cases approved;
 - Approved case selection, anonymization and evidence.
 - Final domain, production host, whether English and Vietnamese CV both available.
 - Approval of scope, performance targets and 4-sprint plan.
+
+## 11. v1.1 UX refinement (PF-015)
+- Prioritize recruiter journey: name, role, experience and work/CV actions immediately visible at mobile 390×844; no decorative full-height intro.
+- Project experience is CV-backed, distinct from simulated case studies. Existing deep links must continue to work.
+- Language links visible without opening mobile menu, accessible current-route indication, 44px header controls and keyboard dismissible menu.
+- CV preview/download disclose Vietnamese PDF; no additional private data. No new analytics or backend.
+- Acceptance: VI/EN desktop/mobile keyboard and navigation smoke tests, lint/build, preview review, owner approval before production. SSR root language remediation and rich case artifacts remain follow-up.
