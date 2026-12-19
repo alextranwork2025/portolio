@@ -31,3 +31,6 @@ ExampleList cards now render on the server; ExampleFilter is the isolated client
 
 ## v1.2 Knowledge Hub reuse
 Reuse PageContainer, Container, SectionTitle, Button, Badge, Icon, ExampleFilter, Navbar, ArticlesSection and existing article routes. ArticlesSection/ArticleGrid render only visible localized card data server-side; detail uses an anchor sidebar and related links. data/articles.ts is server-only with explicit draft/published state, date and related records. Navigation and homepage omit Knowledge Hub until at least one visible article. Preview shows clearly labeled drafts; production only published entries and sitemap only published routes.
+
+## v1.3 Payroll Validation Lab reuse
+Reuse PageContainer, SectionTitle, Button, Badge, ExampleDetail, existing Case Study routes, locale and SEO utilities. New PayrollLab client component isolates in-memory workflow, localized interaction and event log. Pure lib/demo/payroll.ts engine independently unit-tested. Preview gate in lib/demo/visibility.ts controls CTA, route and sitemap. No new packages or edits to shared navigation/theme.

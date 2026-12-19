@@ -6,6 +6,7 @@ import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { getExamples,label } from "@/data/mvp";
+import { showPayrollLab } from "@/lib/demo/visibility";
 import { getCaseArtifact } from "@/data/case-artifacts";
 import { withLocale } from "@/lib/i18n";
 import type { Locale } from "@/types/content";
@@ -43,6 +44,7 @@ export function ExampleDetail({locale,item,kind}:{locale:Locale;item:Item;kind:s
         <div className="rounded-xl border border-neutral-200 bg-white p-4 dark:border-neutral-800 dark:bg-neutral-950"><h2 className="text-xs font-medium text-neutral-600 dark:text-neutral-400">{l("Vai trò phân tích","Analysis role")}</h2><p className="mt-2 text-sm font-medium leading-6">{item.role}</p></div>
       </div>
       <p className="mt-3 text-xs leading-6 text-neutral-600 dark:text-neutral-400">{l("Bài toán và tài liệu bên dưới là thiết kế minh họa, không phải hồ sơ dự án thực tế hoặc kết quả đã triển khai.","The scenario and artifacts below are illustrative designs, not actual project records or delivered outcomes.")}</p>
+      {item.slug==="payroll-validation"&&showPayrollLab()&&<div className="mt-5 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-[var(--accent)] bg-[var(--accent-soft)] p-4 sm:p-5"><div><h2 className="font-semibold text-[var(--accent)]">{l("Thử quy trình trực tiếp","Try the interactive workflow")}</h2><p className="mt-1 text-sm leading-6">{l("Kiểm tra dữ liệu giả lập, xử lý sai lệch và khóa kỳ theo Business Rules.","Validate synthetic data, resolve issues and lock a period according to business rules.")}</p></div><Button href={withLocale(locale,"/case-studies/payroll-validation/demo")}>{l("Mở Payroll Lab","Open Payroll Lab")}</Button></div>}
     </header>
     <div className="mt-6 grid gap-4 lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-10">
       <aside className="min-w-0">

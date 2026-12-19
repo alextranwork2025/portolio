@@ -45,3 +45,6 @@ PF-015 / UX-07/08: SEO metadata, server language, crawl policy (owner approved i
 - KH-05: PF-016 user/usability tests and follow-up; KH-06 analytics proposal moved to [PF-017 #25](https://github.com/alextranwork2025/portolio/issues/25) and requires separate privacy approval. Neither is implemented by this feature branch.
 
 Release candidate approved on 2026-12-19; local production-mode lint/build and 34 sitemap URL checks passed. Pending live deployment and browser smoke test.
+
+## v1.3 — Interactive Portfolio
+[PF-018 #26](https://github.com/alextranwork2025/portolio/issues/26), P1: Payroll Lab with three preset scenarios; validation engine and approval/lock guardrails; localized session log and traceability cards. Preview-only until owner approval. Split from #12; HRM/other demos, authentic authorization, calculation, uploads and AI out of scope. #23 mobile/accessibility and #25 privacy/analytics remain open.
