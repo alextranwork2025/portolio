@@ -79,3 +79,17 @@ Release approval received 2026-12-19; PR #30 is the release vehicle. Mobile/keyb
 No real records, integrations, actual authorization, analytics or AI. #23 remains long-term accessibility/usability follow-up.
 
 Release gate enabled with explicit owner approval 2026-12-19, PR #32. Full device/keyboard review remains in #23; #31 tracks release verification.
+
+## v1.6 — BA Methodology (PF-021 / #33)
+[PF-021 #33](https://github.com/alextranwork2025/portolio/issues/33) — continuation approved 2026-12-19.
+| Story | Priority | Acceptance / deliverable | Status |
+|---|---|---|---|
+| BM-01 | P1 | VI/EN lifecycle hub + five stage detail pages; iterative navigation. | Owner approved; implemented and automated checks passed |
+| BM-02 | P1 | 5 guides (15 techniques, inputs/outputs, exit criteria, pitfalls/examples, evidence links to existing pages). | Owner approved content 2026-12-19 |
+| BM-03 | P1 | 25 interactive checklist items, progress/reset, localized Markdown copy and text fallback. | Owner approved; implemented and automated checks passed |
+| BM-04 | P0 | Scoped nav/home links, independent preview gate/noindex; production 404 and sitemap exclusion. | Owner-approved gate enabled; production QA passed |
+| BM-05 | P1 | Automated content/logic and route regression, browser/device UAT, owner review, release. | 26/26 unit, lint/build, 115 production HTTP checks passed; live smoke pending |
+
+No new packages, accounts, telemetry, personal records, AI. #23 remains usability/accessibility follow-up. No production merge before owner approval.
+
+Release approval received 2026-12-19, PR #34. Full accessibility and mobile review continues in #23; #33 records production verification.

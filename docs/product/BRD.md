@@ -139,3 +139,19 @@ Out of scope: actual employee records/decision-making, actual role permissions, 
 
 ### Release decision (2026-12-19)
 Owner approved all three new Labs and production release. Demo Center publication gate enabled; public hub/detail URLs included in sitemap (66 total). Existing Payroll Lab/Artifact Library/CV policies unchanged. 21/21 unit tests, lint/build, 99 local production HTTP checks pass. Live verification and full mobile/keyboard follow-up tracked in #31/#23. No actual authorization, data storage or AI.
+
+## 19. v1.6 — BA Methodology (PF-021 / #33)
+Owner requested continuation 2026-12-19 after v1.5. Business objective: make the portfolio's BA approach intelligible, actionable and demonstrable rather than presenting disconnected lists of skills. Audience: recruiters assessing reasoning and BA practitioners revisiting a project workflow. This is a proposed illustrative framework, not verified personal workflow, a client methodology, a certified process or claims of measured business results. Owner approves public wording before release.
+
+| ID | Requirement | Acceptance |
+|---|---|---|
+| BM-01 | Discover iterative framework | Localized hub and five stage pages (Discovery/scoping, Requirements, Modeling, Delivery, UAT/change). Show stage navigation and return to discovery; explain iteration, no mandatory waterfall. |
+| BM-02 | Learn practical techniques | Each stage includes question, inputs, 3 techniques with actions and deliverables, outputs, exit criteria, pitfall and concrete fictional example. Evidence links map to public portfolio case studies, artifacts and Labs. Content consistent VI/EN and honest about simulation. |
+| BM-03 | Reuse practical toolkit | Five self-review checklist items per stage (25 total); tick/un-tick, count/progress, reset and copy localized Markdown reflecting check state; visible manual-copy fallback. State only in current page memory, no tracking/persistence, not a certification. |
+| BM-04 | Visibility and UX | Reuse font, theme, locale, Navbar/home discovery, semantic controls, responsive reading layout, anchors and keyboard focus. Preview/dev shows labeled drafts with noindex; production hides CTAs/nav and returns 404 from all 6 paths per locale until explicit approval; sitemap excludes drafts. Existing v1.5 routes/CV/download policies preserved. |
+| BM-05 | QA/release | Verify bilingual content completeness, evidence paths, checklist logic, HTTP/regression builds and browser visual/keyboard review; Vercel preview then owner publication approval, separate gate change and production smoke. |
+
+Out of scope: external research certification, paid templates, accounts, persistent checklist state, analytics, AI Assistant, confidential deliverables, new dependencies. All public-source examples are synthetic; source is visible in GitHub and must never contain confidential content. Rollback: disable methodology gate or revert feature release. Stage checklist is a self-review aid, not project approval.
+
+### Release decision (2026-12-19)
+Owner approved all BA Methodology content, five guides and interactive toolkit. Publication gate enabled; bilingual hub and stage URLs added to sitemap (78 total). Framework remains a proposed illustrative approach, not certified or claimed client outcomes. 26/26 unit tests, lint/build and 115 local production HTTP checks passed. Live verification and full device/keyboard follow-up tracked in #33 and #23. No persistence or new tracking.
