@@ -1,11 +1,28 @@
-import { AboutPreview } from "@/components/sections/AboutPreview";
 import { ContactCTA } from "@/components/sections/ContactCTA";
 import { Hero } from "@/components/sections/Hero";
 import { Container } from "@/components/ui/Container";
 import { SectionTitle } from "@/components/ui/SectionTitle";
 import { Button } from "@/components/ui/Button";
 import { ExampleList } from "@/components/project/ExampleList";
-import { getLocale,withLocale } from "@/lib/i18n";
+import { ExperienceGrid } from "@/components/project/ExperienceGrid";
+import { getLocale, withLocale } from "@/lib/i18n";
 import { label } from "@/data/mvp";
-type Props={params:Promise<{locale:string}>};
-export default async function Home({params}:Props){const locale=getLocale((await params).locale);const l=(vi:string,en:string)=>label(locale,vi,en);return <><Hero locale={locale}/><AboutPreview locale={locale}/><section className="border-y border-neutral-200 py-16 dark:border-neutral-800"><Container><SectionTitle eyebrow={l("Bài toán minh họa","Selected work")} title={l("Từ yêu cầu đến giải pháp","From requirements to solutions")} description={l("Ba case study mô phỏng, với quy trình, business rules và tiêu chí nghiệm thu.","Three simulated case studies with processes, business rules and acceptance criteria.")}/><div className="mt-8"><ExampleList locale={locale} kind="case-studies"/></div><div className="mt-8"><Button href={withLocale(locale,"/skills")} variant="secondary">{l("Xem kỹ năng","Explore skills")}</Button></div></Container></section><ContactCTA locale={locale}/></>;}
+type Props = { params: Promise<{locale:string}> };
+export default async function Home({params}: Props) {
+  const locale = getLocale((await params).locale);
+  const l = (vi:string,en:string) => label(locale,vi,en);
+  return <>
+    <Hero locale={locale}/>
+    <section className="py-10 sm:py-14">
+      <Container>
+        <div className="flex flex-wrap items-end justify-between gap-4"><SectionTitle title={l("Dự án tiêu biểu", "Selected project experience")} description={l("Các hệ thống tôi đã tham gia phân tích theo hồ sơ nghề nghiệp.", "Systems I contributed to, as documented in my professional profile.")}/><Button href={withLocale(locale,"/projects")} variant="secondary">{l("Tất cả dự án","All projects")}</Button></div>
+        <div className="mt-6"><ExperienceGrid locale={locale} compact/></div>
+      </Container>
+    </section>
+    <section className="border-y border-neutral-200 py-10 dark:border-neutral-800 sm:py-14">
+      <Container><SectionTitle title={l("Case Study nghiệp vụ","Business analysis case studies")} description={l("Ba bài toán mô phỏng thể hiện cách phân tích quy trình, yêu cầu và tiêu chí nghiệm thu; không phải kết quả triển khai thực tế.","Three simulated scenarios demonstrating process analysis, requirements and acceptance criteria; not production outcomes.")}/><div className="mt-6"><ExampleList locale={locale} kind="case-studies" showFilters={false}/></div><div className="mt-6"><Button href={withLocale(locale,"/case-studies")} variant="secondary">{l("Tất cả Case Study","All case studies")}</Button></div></Container>
+    </section>
+    <section className="py-10 sm:py-14"><Container><SectionTitle title={l("Kinh nghiệm & kỹ năng","Experience & skills")} description={l("Nền tảng phân tích nghiệp vụ, kiểm thử và phát triển phần mềm hỗ trợ tôi kết nối yêu cầu với triển khai.","A background in business analysis, testing and software development helps me connect requirements to delivery.")}/><div className="mt-5 flex flex-wrap gap-3"><Button href={withLocale(locale,"/about")} variant="secondary">{l("Hồ sơ nghề nghiệp","Professional profile")}</Button><Button href={withLocale(locale,"/skills")} variant="secondary">{l("Xem kỹ năng","Explore skills")}</Button></div></Container></section>
+    <ContactCTA locale={locale}/>
+  </>;
+}

@@ -15,3 +15,6 @@ Before implementing: read the relevant source, list reuse candidates in task/PR,
 
 ## MVP reuse
 Reused Navbar, Footer, Hero, AboutPreview, ContactCTA, Container, PageContainer, SectionTitle, Button, Badge and CaseStudySection. Added ExampleList (shared locale-aware project/case filtering) and ExampleDetail (one common case detail template) because the legacy project cards and case routes could not share bilingual structured demonstration data without breaking older contracts.
+
+## v1.1 Sprint 1 reuse
+Reused Container, Button, Badge, Icon, SectionTitle, Hero, Navbar, LanguageSwitcher, Footer, ContactCTA, PageContainer and ExampleList. Added ExperienceGrid to share CV-backed project summaries between Home and Projects without duplicating content; ExampleList retains detailed simulation links and gains optional filters for the featured section.

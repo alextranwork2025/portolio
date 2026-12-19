@@ -20,3 +20,11 @@ Draft scope. GitHub Issues are the operational source for status and AC; this fi
 P0 estimated effort: 31 hours (rough; re-estimate after baseline; waiting for approvals excluded).
 Priority: P0 release blocker, P1 next release, P2 future discovery.
 Refinement: owner confirms story, AC, dependencies and public-content approval before Ready. Split work items if too large. Do not infer completion from files alone.
+
+## v1.1 refinement
+| ID / Issue | Priority | Scope | Status |
+|---|---|---|---|
+| [PF-015](https://github.com/alextranwork2025/portolio/issues/18) | P1 post-MVP | UX-01/02/03/05/06: compact homepage, distinct project experience, navigation/mobile, CV preview | Sprint 1 implementation / pending PR review |
+| PF-015 follow-up | P1 | UX-04/07/08/09: detailed case artifacts, copy/accessibility audit, performance and approved measurement | Next sprint; owner approval needed for content and analytics |
+
+GitHub issue remains operational source of status; baseline estimates are not revised here.
