@@ -1,3 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getBaseUrl } from "@/lib/utils";
-export default function robots(): MetadataRoute.Robots {return {rules:{userAgent:"*",disallow:"/"},sitemap:`${getBaseUrl()}/sitemap.xml`};}
+import { isIndexableProduction } from "@/lib/seo";
+export default function robots(): MetadataRoute.Robots {
+  // Production crawler must be allowed to read the CV's X-Robots-Tag header.
+  return isIndexableProduction() ? {rules:{userAgent:"*",allow:"/"},sitemap:`${getBaseUrl()}/sitemap.xml`} : {rules:{userAgent:"*",disallow:"/"}};
+}

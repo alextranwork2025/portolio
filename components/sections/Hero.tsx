@@ -15,7 +15,7 @@ export function Hero({ locale }: { locale: Locale }) {
         <h1 className="mt-3 font-serif text-4xl leading-tight tracking-tight sm:text-6xl lg:text-7xl">{profile.name}</h1>
         <p className="mt-4 max-w-xl text-base leading-7 text-neutral-600 dark:text-neutral-300 sm:text-lg sm:leading-8">{l("Tôi phân tích nghiệp vụ và thiết kế giải pháp cho hệ thống ERP, HRM, Payroll và các sản phẩm số.", "I analyze business needs and design solutions for ERP, HRM, payroll and digital products.")}</p>
         <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm font-medium">
-          <span className="font-semibold">{l("2,5+ năm kinh nghiệm", "2.5+ years of experience")}</span><span className="text-neutral-500 dark:text-neutral-400">BRD · SRS · UAT</span>
+          <span className="font-semibold">{l("2,5+ năm kinh nghiệm", "2.5+ years of experience")}</span><span className="text-neutral-600 dark:text-neutral-400">BRD · SRS · UAT</span>
         </div>
         <div className="mt-6 grid grid-cols-2 gap-3 sm:flex sm:flex-wrap">
           <Button href={withLocale(locale, "/projects")} className="gap-2">{l("Xem dự án", "View projects")}<Icon name="arrow" className="h-4 w-4"/></Button>

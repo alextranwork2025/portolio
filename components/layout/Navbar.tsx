@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { profile } from "@/data/profile";
 import { Icon } from "@/components/ui/Icon";
 import { LanguageSwitcher } from "@/components/layout/LanguageSwitcher";
@@ -16,7 +16,6 @@ export function Navbar({ locale }: { locale: Locale }) {
   const open = openPath === pathname;
   const t = createTranslator(locale);
   const links = ["projects", "caseStudies", "about", "skills", "contact"] as const;
-  useEffect(() => { document.documentElement.lang = locale; }, [locale]);
   function toggleTheme() {
     const next = !document.documentElement.classList.contains("dark");
     document.documentElement.classList.toggle("dark", next);

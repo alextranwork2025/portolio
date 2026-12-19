@@ -25,3 +25,4 @@ Knowledge Hub moves after UX refinement; earlier baseline roadmap remains histor
 - Sprint 1 owner-approved, PR #19 merged, Vercel production verified HTTP 200 on VI and EN.
 - Sprint 2 project detail pages: four CV-backed experience entries on a separate branch, pending preview and owner content acceptance. Sprint 3 artifacts remain separate.
 - Sprint 2 approved via continuation, PR #20 merged. Sprint 3 case evidence implemented on separate branch for UAT; final quality/accessibility and measurement remain Sprint 4.
+- Sprint 3 owner-approved; PR #21 merged and production deployed. Sprint 4 quality changes and crawl policy approved for public portfolio, excluding PDF index; analytics remains separate. Preview UAT and production verification required to close v1.1.

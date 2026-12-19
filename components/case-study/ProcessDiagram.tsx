@@ -5,7 +5,7 @@ export function ProcessDiagram({ steps = ["Problem", "Research", "Analysis", "In
         <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-[var(--accent-soft)] text-xs font-semibold text-[var(--accent)]">{index+1}</span>
         <p className="text-sm font-medium leading-6 text-neutral-950 dark:text-neutral-50">{step}</p>
       </div>
-      {index !== steps.length-1 && <span aria-hidden="true" className="text-neutral-500">↓</span>}
+      {index !== steps.length-1 && <span aria-hidden="true" className="text-neutral-600 dark:text-neutral-400">↓</span>}
     </li>)}
   </ol>;
   return <div className="grid gap-3 sm:grid-cols-3 lg:grid-cols-6">

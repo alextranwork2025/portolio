@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/seo";
 import { ContactCTA } from "@/components/sections/ContactCTA";
 import { Hero } from "@/components/sections/Hero";
 import { Container } from "@/components/ui/Container";
@@ -26,3 +27,5 @@ export default async function Home({params}: Props) {
     <ContactCTA locale={locale}/>
   </>;
 }
+
+export async function generateMetadata({params}: Props) { const locale=getLocale((await params).locale); return pageMetadata(locale,"",label(locale,"Trần Việt Anh – Business Analyst","Trần Việt Anh – Business Analyst"),label(locale,"Portfolio của Trần Việt Anh: kinh nghiệm Business Analyst về ERP, HRM, Payroll, dự án và Case Study nghiệp vụ.","Portfolio of Trần Việt Anh: business analysis experience in ERP, HRM, payroll, projects and simulated case studies.")); }

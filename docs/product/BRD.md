@@ -87,3 +87,6 @@ Four CV-backed project detail pages with role, scope, contributions, deliverable
 
 ## 13. v1.1 Sprint 3 — case-study evidence
 Three simulated cases require skim-friendly summary, anchors, AS-IS/TO-BE ordered process diagrams, one illustrative domain-specific decision/state/evidence matrix, business rules with stable IDs, GWT acceptance scenarios linked to rule IDs, deliverables, expected outcomes and next case/contact. VI/EN parity, responsive evidence cards/table, no actual payroll/financial/CV data, no claim of actual implementation. Existing simulation deep links remain available.
+
+## 14. v1.1 Sprint 4 — release quality & approved discovery
+Owner chose to allow indexing of public portfolio pages while excluding the downloadable CV PDF. Production-only robots allow crawling, canonical stable production URLs, bilingual hreflang and sitemap; PDF carries X-Robots-Tag noindex so crawlers can read the exclusion; preview stays noindex. The PDF is still publicly downloadable; noindex is not access control. Server document language must match locale, unique page titles/descriptions, visible keyboard focus and adequate contrast. No tracking or analytics installed. Full QA smoke test, owner approval and Vercel confirmation.

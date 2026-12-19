@@ -34,3 +34,6 @@ PF-015 / UX-03: four real project detail pages, shared CV-backed bilingual data,
 
 ### Sprint 3 refinement
 PF-015 / UX-04: redesign 3 bilingual simulated case studies; process comparison, illustrative decision/state/evidence table, rule-to-AC traceability, anchors, related case and contact. Validate mobile/tablet/desktop, legacy links and cross-language behavior. Owner UAT before production.
+
+### Sprint 4 refinement
+PF-015 / UX-07/08: SEO metadata, server language, crawl policy (owner approved indexing public pages; PDF noindex), contrast remediation, automated axe and route regression. UX-09 analytics/field measurement deferred until a privacy-reviewed measurement plan; no tracking added.
