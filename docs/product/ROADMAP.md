@@ -29,3 +29,5 @@ Knowledge Hub moves after UX refinement; earlier baseline roadmap remains histor
 
 ## v1.2 Knowledge Hub
 v1.1 production commit 42465bf9 approved and verified (PR #22); PF-015 closed with deferred work in #23. PF-011 v1.2: implement bilingual reviewable draft articles and Knowledge Hub UI on feature branch, owner approves individual article publication before editing publication status, run release QA, then merge. Analytics remains gated; CMS later.
+
+- 2026-12-19: owner approved all three bilingual articles; release candidate passes local production-mode QA. Analytics deferred to [PF-017 #25](https://github.com/alextranwork2025/portolio/issues/25) pending privacy approval; usability follow-up remains #23.

@@ -4,7 +4,7 @@ import type { Article, Locale, LocalizedText } from "@/types/content";
 const tx = (vi:string,en:string):LocalizedText => ({vi,en});
 const articles: Article[] = [
   {
-    slug:"payroll-input-validation", status:"draft", publishedOn:null,
+    slug:"payroll-input-validation", status:"published", publishedOn:"2026-12-19",
     category:tx("ERP & nghiệp vụ","ERP & business domain"),
     title:tx("Thiết kế luồng kiểm soát dữ liệu trước khi tính lương","Designing payroll input validation before calculation"),
     description:tx("Cách phân tích nguồn dữ liệu, phân loại lỗi và thiết kế điều kiện khóa kỳ lương có thể kiểm thử.","How to analyze data sources, classify validation failures and define testable payroll-period locking conditions."),
@@ -33,7 +33,7 @@ const articles: Article[] = [
     ],
   },
   {
-    slug:"brd-to-uat-traceability",status:"draft",publishedOn:null,
+    slug:"brd-to-uat-traceability",status:"published", publishedOn:"2026-12-19",
     category:tx("Business Analysis","Business analysis"),
     title:tx("Từ BRD đến UAT: giữ nhất quán yêu cầu xuyên suốt triển khai","From BRD to UAT: maintaining requirements traceability"),
     description:tx("Một cách tổ chức mã định danh, business rules và Acceptance Criteria để yêu cầu không thất lạc khi chuyển giao.","An approach to IDs, business rules and acceptance criteria that keeps requirements traceable through delivery."),
@@ -59,7 +59,7 @@ const articles: Article[] = [
     ],
   },
   {
-    slug:"ai-assisted-business-analysis",status:"draft",publishedOn:null,
+    slug:"ai-assisted-business-analysis",status:"published", publishedOn:"2026-12-19",
     category:tx("AI & công nghệ","AI & technology"),
     title:tx("Ứng dụng AI trong Business Analysis: từ bản nháp đến bằng chứng","AI-assisted business analysis: from drafts to evidence"),
     description:tx("Quy trình dùng AI hỗ trợ khảo sát, đặc tả và kiểm tra yêu cầu nhưng vẫn giữ quyền quyết định của BA và stakeholder.","A workflow for using AI to support discovery, specification and review while keeping decisions with the analyst and stakeholders."),
