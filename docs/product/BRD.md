@@ -81,3 +81,6 @@ Owner approves content inventory and all P0 issue AC; at least 3 cases approved;
 - Language links visible without opening mobile menu, accessible current-route indication, 44px header controls and keyboard dismissible menu.
 - CV preview/download disclose Vietnamese PDF; no additional private data. No new analytics or backend.
 - Acceptance: VI/EN desktop/mobile keyboard and navigation smoke tests, lint/build, preview review, owner approval before production. SSR root language remediation and rich case artifacts remain follow-up.
+
+## 12. v1.1 Sprint 2 — project evidence
+Four CV-backed project detail pages with role, scope, contributions, deliverable types, CV-attributed user scale and delivery stage; VI/EN parity, links from home/project list, next project/contact, valid metadata and sitemap. No actual internal artifacts, independently verified claims or new client identities published. Owner UAT before release.

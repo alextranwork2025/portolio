@@ -28,3 +28,6 @@ Refinement: owner confirms story, AC, dependencies and public-content approval b
 | PF-015 follow-up | P1 | UX-04/07/08/09: detailed case artifacts, copy/accessibility audit, performance and approved measurement | Next sprint; owner approval needed for content and analytics |
 
 GitHub issue remains operational source of status; baseline estimates are not revised here.
+
+### Sprint 2 refinement
+PF-015 / UX-03: four real project detail pages, shared CV-backed bilingual data, distinct from simulated examples; metadata, sitemap, links, unknown slug regression. Pending PR and owner content approval. No internal file disclosure or fabricated project results.
