@@ -65,3 +65,17 @@ Roadmap approved 2026-12-19. Operational tracking: [PF-019 #29](https://github.c
 Not in scope: PDF/DOCX export, uploads, CMS, paid downloads, authentication, tracking, real-company records, AI assistant. No new dependencies.
 
 Release approval received 2026-12-19; PR #30 is the release vehicle. Mobile/keyboard visual follow-up remains tracked under #23; no fabricated UAT results.
+
+## v1.5 — Interactive Demo Center (PF-020 / #31)
+[PF-020 #31](https://github.com/alextranwork2025/portolio/issues/31) — scope approved 2026-12-19.
+| Story | Priority | Acceptance / deliverable | Status |
+|---|---|---|---|
+| DC-01 | P1 | Four bilingual Lab links; preserve Payroll URL; nav/home discovery gated. | Owner approved; implemented and automated checks passed |
+| DC-02 | P1 | HRM presets, validation, invalidation after edit, activation guard, immutable final state. | Owner approved; implemented and automated checks passed |
+| DC-03 | P1 | Workflow role/state checks, threshold routing, return/revise, final state and history. | Owner approved; implemented and automated checks passed |
+| DC-04 | P1 | First-match order decision table, presets, boundary cases and explanations. | Owner approved; implemented and automated checks passed |
+| DC-05 | P0 | Bilingual evidence, unit/HTTP regression, noindex and visibility, browser UAT and separate owner release. | Owner approved; 21/21 unit, lint/build, 99 production HTTP checks passed; live UAT pending |
+
+No real records, integrations, actual authorization, analytics or AI. #23 remains long-term accessibility/usability follow-up.
+
+Release gate enabled with explicit owner approval 2026-12-19, PR #32. Full device/keyboard review remains in #23; #31 tracks release verification.
