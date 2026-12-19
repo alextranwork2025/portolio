@@ -21,3 +21,6 @@ Reused Container, Button, Badge, Icon, SectionTitle, Hero, Navbar, LanguageSwitc
 
 ## v1.1 Sprint 2 reuse
 ExperienceGrid now consumes data/experience.ts for summaries and detail links. Added ExperienceDetail, reusing PageContainer, Badge, Button, Icon and CaseStudySection; actual experience is kept distinct from simulated ExampleDetail, preserving existing routes.
+
+## v1.1 Sprint 3 reuse
+ExampleDetail retains its route contract and reuses PageContainer, Button, Badge, Icon, Deliverables, and enhanced ProcessDiagram (optional steps and ordered flow variant; default unchanged). CaseArtifact renders responsive decision matrices, traceable rules and Given/When/Then scenarios from localized data/case-artifacts.ts. A local Section wrapper supports case anchor navigation without modifying the shared CaseStudySection used in real project detail.

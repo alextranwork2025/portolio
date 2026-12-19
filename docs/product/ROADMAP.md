@@ -24,3 +24,4 @@ Knowledge Hub moves after UX refinement; earlier baseline roadmap remains histor
 ### Release evidence (19/12/2026)
 - Sprint 1 owner-approved, PR #19 merged, Vercel production verified HTTP 200 on VI and EN.
 - Sprint 2 project detail pages: four CV-backed experience entries on a separate branch, pending preview and owner content acceptance. Sprint 3 artifacts remain separate.
+- Sprint 2 approved via continuation, PR #20 merged. Sprint 3 case evidence implemented on separate branch for UAT; final quality/accessibility and measurement remain Sprint 4.
