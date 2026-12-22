@@ -104,3 +104,6 @@ Release approval received 2026-12-19, PR #34. Full accessibility and mobile revi
 | LH-08/10 (#41) | P1/P0 | Local progress, QA, publish gate, BRD LH-08/10 |
 
 All stories in preview review until owner accepts content and release; no production publication in scope approval.
+
+### v1.9 release acceptance (2026-12-22)
+Owner approved all five story groups and content; release validation and deployment evidence in Epic #37 / PR #43. Full device and assistive-technology UAT tracked separately in #23.

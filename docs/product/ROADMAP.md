@@ -65,3 +65,5 @@ Epic #37. v1.7 Services and v1.8 Toolkit remain proposed, not dependencies.
 - Sprint 3: LH-05/06/07/08/09 ten practice/quiz scenarios, fifty interview Q&A, filters and local progress.
 - Sprint 4: LH-10 review content, regression and route gates; owner release approval then merge and production smoke.
 Estimate seven working days including content review, subject to UAT. Preview only, owner approves release separately.
+
+- v1.9 owner approved content and official release 2026-12-22; gate enabled. Production verification in Epic #37 and PR #43. v1.7 and v1.8 remain proposed; AI Assistant on hold.

@@ -158,7 +158,7 @@ Owner approved all BA Methodology content, five guides and interactive toolkit. 
 
 ## v1.9 — BA Learning Hub (PF-023, 2026-12-22)
 
-**Status:** scope approved; bilingual content is draft, public release requires owner acceptance. Independent of v1.7/v1.8. No account, AI, backend, paid dependency or tracking.
+**Status:** owner approved bilingual content and official v1.9 release on 2026-12-22. Independent of v1.7/v1.8. No account, AI, backend, paid dependency or tracking.
 
 **Problem & outcome:** a viewer can see examples but needs a guided way to discover BA knowledge, apply it to illustrative problems, prepare interviews and track self-study. Success is the user navigating from a level to relevant lessons, understanding the example, trying an exercise and finding supporting evidence; validate through UAT, not invented adoption metrics.
 
@@ -180,3 +180,5 @@ Owner approved all BA Methodology content, five guides and interactive toolkit. 
 **UX:** Existing header Resources group, PageContainer/SectionTitle/Button/Badge. Module nav and four-level roadmap with contextual evidence. No new global style, theme or routing library. Native details, labeled radio controls, live result/feedback, responsive single-column and grids. Server localized data; client state only for filtering, quiz, local progress. Next SEO metadata reused; sitemap only published. 
 
 **Out of scope:** authentication, certificates, leaderboard, commercial course, CMS, tracking, AI, v1.7/v1.8. 
+
+**Release decision (2026-12-22):** Owner approved publication; enable gate and recheck production routes, sitemap, and existing privacy restrictions. Production smoke and final acceptance evidence tracked in Epic #37. Full device and assistive-technology UAT remains follow-up.
