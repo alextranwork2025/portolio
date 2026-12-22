@@ -107,3 +107,12 @@ All stories in preview review until owner accepts content and release; no produc
 
 ### v1.9 release acceptance (2026-12-22)
 Owner approved all five story groups and content; release validation and deployment evidence in Epic #37 / PR #43. Full device and assistive-technology UAT tracked separately in #23.
+
+## v1.9.1 SEO & Brand Identity — PF-024 (#44)
+| Story | Priority | Acceptance |
+|---|---|---|
+| SEO-01 | P0 | Localized metadata and social images; canonical, hreflang and indexing controls preserved |
+| SEO-02 | P0 | Original logo, accessible brand navigation and favicon assets |
+| SEO-03 | P0 | WebSite/Person/ProfilePage/BlogPosting structured data and internal learning link |
+| SEO-04 | P0 | Regression testing and preview review; production only on owner approval |
+| SEO-05 | P1 | Owner verifies Search Console access; submit sitemap and monitor search performance |

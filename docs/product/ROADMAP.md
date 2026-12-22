@@ -67,3 +67,6 @@ Epic #37. v1.7 Services and v1.8 Toolkit remain proposed, not dependencies.
 Estimate seven working days including content review, subject to UAT. Preview only, owner approves release separately.
 
 - v1.9 owner approved content and official release 2026-12-22; gate enabled. Production verification in Epic #37 and PR #43. v1.7 and v1.8 remain proposed; AI Assistant on hold.
+
+## v1.9.1 SEO & Brand Identity (2026-12-22)
+Owner requested SEO improvement and logo design; PF-024 (#44) is an incremental release without changing the approved AI Assistant hold. Implement brand assets, search/social metadata and structured data; validate and review preview before production. Search Console follow-up is separate.

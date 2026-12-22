@@ -1,3 +1,5 @@
+import { JsonLd } from "@/components/seo/JsonLd";
+import { articleSchema } from "@/lib/structured-data";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PageContainer } from "@/components/layout/PageContainer";
@@ -8,14 +10,14 @@ import { getVisibleArticle,getVisibleArticles } from "@/data/articles";
 import { getLocale,withLocale } from "@/lib/i18n";
 import { pageMetadata } from "@/lib/seo";
 import { label } from "@/data/mvp";
-import { formatDate } from "@/lib/utils";
+import { formatDate, getBaseUrl } from "@/lib/utils";
 type Props={params:Promise<{locale:string;slug:string}>};
 export async function generateMetadata({params}:Props) {
   const {locale:raw,slug}=await params;const locale=getLocale(raw);
   const a=getVisibleArticle(locale,slug);if(!a)return {};
   if(a.status==="draft")return {title:`${a.title} | Draft`,description:a.description,robots:{index:false,follow:false}};
   const m=pageMetadata(locale,`/articles/${slug}`,a.title,a.description);
-  return {...m,openGraph:{...m.openGraph,type:"article" as const,publishedTime:a.publishedOn}};
+  return {...m,openGraph:{...m.openGraph,type:"article" as const,publishedTime:a.publishedOn,authors:[`${getBaseUrl()}/${locale}/about`]}};
 }
 export default async function Page({params}:Props) {
   const {locale:raw,slug}=await params;const locale=getLocale(raw);
@@ -23,6 +25,7 @@ export default async function Page({params}:Props) {
   const l=(vi:string,en:string)=>label(locale,vi,en);
   const related=getVisibleArticles(locale).filter(x=>x.slug!==slug).slice(0,2);
   return <PageContainer>
+    {a.status==="published"&&<JsonLd data={articleSchema(getBaseUrl(),locale,a)}/>}
     <Button href={withLocale(locale,"/articles")} variant="secondary">{l("← Tất cả bài viết","← All articles")}</Button>
     <article className="mt-6">
       <header className="max-w-4xl">
