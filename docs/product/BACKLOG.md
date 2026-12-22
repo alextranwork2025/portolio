@@ -135,3 +135,13 @@ Owner approved all five story groups and content; release validation and deploym
 | Total | | 31 | See BRD PF-025 |
 
 All stories reviewed in preview; owner release gate open. Full device and assistive-technology UAT remains tracked separately in #23.
+
+## v1.10.1 Interactive Resume — PF-026 (#48)
+| Story | Priority | Acceptance |
+|---|---|---|
+| IR-01 | P0 | Text-only Alex header, favicon preserved |
+| IR-02 | P0 | Original CV portrait, role, summary and CV/contact actions |
+| IR-03 | P0 | Contact then education; CV-backed verified fields only |
+| IR-04 | P0 | Reverse chronological five-job timeline with bullet contributions and project links |
+| IR-05 | P0 | Selected projects followed by core competencies; existing route contracts unchanged |
+| IR-06 | P0 | VI/EN, responsive, theme, SEO regression, portrait and CV checks; preview approval |
