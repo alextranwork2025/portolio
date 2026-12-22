@@ -46,3 +46,6 @@ Reuse PageContainer, Badge, Button, Container, SectionTitle, Navbar, locale/SEO 
 
 ## v1.9 BA Learning Hub reuse
 Reuse Navbar and LanguageSwitcher (Resources disclosure only), PageContainer, SectionTitle, Button, Badge, existing theme tokens and SEO helper. Added LearningCatalog and LearningProgress for shared localized search/disclosure/quiz and browser-only progress across all Learning Hub sections. No new dependencies, global CSS or duplicate UI primitives.
+
+## v1.9.1 SEO & Brand Identity
+Reuse Navbar, PageContainer, SectionTitle, Button, LanguageSwitcher, existing locale/theme styles and pageMetadata. New shared JsonLd safely serializes route-specific structured data via lib/structured-data.ts; brand assets are in public/brand. No parallel navigation or UI library.

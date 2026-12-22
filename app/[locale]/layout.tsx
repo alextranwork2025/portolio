@@ -10,10 +10,10 @@ import { Navbar } from "@/components/layout/Navbar";
 import { RootDocument } from "@/components/layout/RootDocument";
 import { isLocale, locales } from "@/lib/i18n";
 import { getBaseUrl } from "@/lib/utils";
-import { isIndexableProduction } from "@/lib/seo";
+import { brandIcons, isIndexableProduction } from "@/lib/seo";
 
 type Props = LayoutProps<"/[locale]">;
-export const metadata: Metadata = {metadataBase:new URL(getBaseUrl()),robots:{index:isIndexableProduction(),follow:isIndexableProduction()}};
+export const metadata: Metadata = {metadataBase:new URL(getBaseUrl()),icons:brandIcons,robots:{index:isIndexableProduction(),follow:isIndexableProduction()}};
 export function generateStaticParams() { return locales.map(locale=>({locale})); }
 export default async function LocaleLayout({children,params}:Props) {
   const {locale:value}=await params;

@@ -182,3 +182,11 @@ Owner approved all BA Methodology content, five guides and interactive toolkit. 
 **Out of scope:** authentication, certificates, leaderboard, commercial course, CMS, tracking, AI, v1.7/v1.8. 
 
 **Release decision (2026-12-22):** Owner approved publication; enable gate and recheck production routes, sitemap, and existing privacy restrictions. Production smoke and final acceptance evidence tracked in Epic #37. Full device and assistive-technology UAT remains follow-up.
+
+## PF-024 — SEO & Brand Identity (v1.9.1)
+- Goal: improve discoverability for Trần Việt Anh / Business Analyst, social sharing, and consistent visual identity while preserving existing VI/EN routes and compact navigation.
+- BR-01: unique localized titles and descriptions, canonical and hreflang remain aligned with sitemap; production indexable, preview and draft noindex, CV PDF remains excluded.
+- BR-02: recognizable original A. teal monogram, wordmark, square favicon, Apple icon and bilingual 1200×630 social previews; retain readable navigation and link accessible name.
+- BR-03: machine-readable WebSite, Person, ProfilePage and published BlogPosting data reflecting public content only; no unverified profiles, private information or invented dates.
+- BR-04: relevant internal links; maintain performance, dark mode and existing locale behavior. No new dependencies or analytics.
+- Acceptance: lint, build, existing and SEO tests, metadata/asset/route smoke checks, visual preview; owner approves logo and production publication. Search Console indexing/ranking is a separate monitoring action, never a guaranteed outcome.
