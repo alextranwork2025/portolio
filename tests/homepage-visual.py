@@ -21,7 +21,7 @@ with sync_playwright() as pw:
                 page.evaluate("(theme) => document.documentElement.classList.toggle('dark', theme === 'dark')", theme)
                 size = page.evaluate("({v: document.documentElement.clientWidth, d: document.documentElement.scrollWidth})")
                 assert size["d"] <= size["v"] + 1, (locale, width, theme, size)
-                assert page.locator("main a[download]").count() == 2
+                assert page.locator("main a[download]").count() == 1
                 for selector in ("main a[href='/" + locale + "/projects']", "main a[href='/" + locale + "/contact']", "main a[download]"):
                     box = page.locator(selector).first.bounding_box()
                     assert box and box["height"] >= 43 and box["x"] >= -1 and box["x"] + box["width"] <= width + 1, (locale,width,theme,selector,box)
@@ -38,11 +38,11 @@ with sync_playwright() as pw:
     project.press("Enter")
     page.wait_for_url("**/vi/projects")
     page.goto(base + "/vi", wait_until="networkidle")
-    page.locator("main a[href='/vi/demos/hrm']").click()
-    page.wait_for_url("**/vi/demos/hrm")
+    page.locator("main a[href='/vi/projects/erp-lexora']").first.click()
+    page.wait_for_url("**/vi/projects/erp-lexora")
     page.goto(base + "/vi", wait_until="networkidle")
-    page.locator("main a[href='/vi/learning']").click()
-    page.wait_for_url("**/vi/learning")
+    page.locator("main a[href='/vi/about']").click()
+    page.wait_for_url("**/vi/about")
     page.goto(base + "/en", wait_until="networkidle")
     page.locator("main a[href='/en/contact']").last.click()
     page.wait_for_url("**/en/contact")

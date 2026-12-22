@@ -73,3 +73,6 @@ Owner requested SEO improvement and logo design; PF-024 (#44) is an incremental 
 
 ## v1.10 Homepage & Conversion Optimization (2026-12-22)
 PF-025 (#46), scope approved. Four stages: UX/hero/highlights; project/case/lab/resources hierarchy; CTA, responsive, SEO and measurement plan; regression, preview UAT and release gate. Original estimate 7 days, 31 story points, subject to actual QA/owner availability. No tracking or AI Assistant. Keep v1.9.1 SEO/brand and all route contracts. Production after separate owner review.
+
+## v1.10.1 Interactive Resume (2026-12-22)
+PF-026 (#48): owner requested recruiter-focused digital CV before v1.12 Content Depth. Six ordered sections, remove header icon only, reuse CV photo and existing profile content. Preview and separate production approval. BA Toolkit deferred; no new feature scope.

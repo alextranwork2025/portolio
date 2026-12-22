@@ -52,3 +52,6 @@ Reuse Navbar, PageContainer, SectionTitle, Button, LanguageSwitcher, existing lo
 
 ## v1.10 Homepage & Conversion Optimization
 Reuse Hero, ContactCTA, Container, SectionTitle, Button, Badge, Icon, ExperienceGrid, ExampleList, Navbar, locale/SEO helpers, existing demo catalog, publication gates and theme. Homepage composes compact server-rendered lab/resource links and existing cards; no new UI primitives, client state, dependencies or global CSS.
+
+## v1.10.1 Interactive Resume
+Reuse Navbar, Hero, Container, SectionTitle, Button, Badge, Icon, ExperienceGrid, localized profile/project data and SEO helpers. ResumeSections composes four server-rendered sections and CV-backed data/resume.ts; no new client state, dependency or shared theme. Navbar retains text wordmark and existing behavior. Portrait extracted intact from approved public CV; asset public/images/profile.jpg.

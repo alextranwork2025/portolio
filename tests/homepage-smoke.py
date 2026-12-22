@@ -76,21 +76,33 @@ with concurrent.futures.ThreadPoolExecutor(max_workers=6) as executor:
     print(f"SEO route checks: {len(list(executor.map(check_route, urls)))}/90")
 for locale in ("vi", "en"):
     path = "/" + locale
-    page = Page(fetch(path)[0].decode())
+    html = fetch(path)[0].decode()
+    page = Page(html)
+    ordered_ids = ["personal-profile", "resume-contact", "resume-education", "work-experience", "selected-projects", "core-competencies"]
+    positions = [html.index(f'id="{section}"') for section in ordered_ids]
+    assert positions == sorted(positions), path
+    header = html.split("</header>", 1)[0].split("<header", 1)[-1]
+    assert "/brand/alex-mark.png" not in header, path
+    assert all(company in html for company in ["LLA Technology","BMSTECH","BLUEOC","GREENWICH","ALPHAWAY TECHNOLOGY"])
+    assert "mailto:alextran.work2025@gmail.com" in html
     assert [h for h in page.headings if h[0] == "h1"] == [["h1", "Trần Việt Anh"]]
     h2 = [h[1] for h in page.headings if h[0] == "h2"]
-    expected = ["Năng lực chuyên môn", "Dự án tiêu biểu", "Case Study nghiệp vụ", "Trải nghiệm Lab nghiệp vụ", "Phương pháp làm việc", "Kiến thức & tài nguyên", "Cùng trao đổi về cơ hội công việc"] if locale == "vi" else ["Core expertise", "Selected projects", "Business analysis case studies", "Try a business analysis lab", "How I work", "Knowledge & resources", "Let's discuss a work opportunity"]
+    expected = ["Liên hệ", "Học vấn", "Kinh nghiệm làm việc", "Dự án tiêu biểu", "Năng lực chuyên môn"] if locale == "vi" else ["Contact", "Education", "Work Experience", "Selected Projects", "Core Competencies"]
     assert h2 == expected, (path, h2)
     links = {a.get("href") for a in page.anchors}
-    required = ["/projects", "/projects/erp-lexora", "/projects/enterprise-lms", "/case-studies", "/case-studies/payroll-validation/demo", "/demos/hrm", "/demos/workflow", "/demos/business-rules", "/methodology", "/skills", "/about", "/learning", "/artifacts", "/articles", "/contact"]
+    required = ["/projects", "/projects/erp-lexora", "/projects/enterprise-lms", "/projects/university-management", "/projects/hospital-asset-management", "/skills", "/about", "/contact"]
     assert {path + p for p in required} <= links, (path, {path+p for p in required} - links)
-    assert sum(a.get("href") == "/cv-tran-viet-anh.pdf" and "download" in a for a in page.anchors) == 2
+    assert sum(a.get("href") == "/cv-tran-viet-anh.pdf" and "download" in a for a in page.anchors) == 1
     assert any(a.get("href") == "/cv-tran-viet-anh.pdf" and a.get("target") == "_blank" for a in page.anchors)
+    assert "profile.jpg" in fetch(path)[0].decode()
     assert page.scripts and any("@graph" in s for s in page.scripts)
-    print(f"{locale}: heading hierarchy, 15 destinations, CV actions and WebSite schema passed")
+    print(f"{locale}: heading hierarchy, 8 resume destinations, CV actions and WebSite schema passed")
 _, headers = fetch("/cv-tran-viet-anh.pdf")
 assert "noindex" in headers["X-Robots-Tag"]
 assert b"Allow: /" in fetch("/robots.txt")[0]
 for asset in ("alex-mark.png", "favicon.png", "apple-touch-icon.png", "alex-logo.png", "share-vi.png", "share-en.png"):
     assert fetch("/brand/" + asset)[1].get_content_type() == "image/png"
 print("CV noindex, production robots, 6 brand assets passed")
+
+assert fetch("/images/profile.jpg")[1].get_content_type() == "image/jpeg"
+print("Profile portrait accessible")

@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { profile } from "@/data/profile";
@@ -93,7 +92,7 @@ export function Navbar({ locale, showArticles = false, showArtifacts = false, sh
   }}>
     <a href="#main-content" className="sr-only focus:not-sr-only focus:absolute focus:left-3 focus:top-2 focus:z-50 focus:rounded-lg focus:bg-[var(--background)] focus:p-3">{locale === "vi" ? "Đến nội dung chính" : "Skip to main content"}</a>
     <nav className="mx-auto flex h-16 w-full max-w-7xl items-center justify-between gap-2 px-4 sm:px-8" aria-label={locale === "vi" ? "Điều hướng chính" : "Main navigation"}>
-      <Link href={withLocale(locale, "/")} onClick={closeMenus} aria-label={t("nav.home")} aria-current={pathname === withLocale(locale, "/") ? "page" : undefined} className="flex min-h-11 shrink-0 items-center gap-1.5 font-serif text-2xl font-semibold"><Image src="/brand/alex-mark.png" alt="" width={32} height={32} unoptimized/><span className="max-[359px]:hidden">{profile.shortName}</span></Link>
+      <Link href={withLocale(locale, "/")} onClick={closeMenus} aria-label={t("nav.home")} aria-current={pathname === withLocale(locale, "/") ? "page" : undefined} className="flex min-h-11 shrink-0 items-center gap-1.5 font-serif text-2xl font-semibold"><span>{profile.shortName}</span></Link>
       <div ref={desktopRef} className="hidden items-center gap-1 lg:flex">
         {navLink("projects")}
         {navLink("caseStudies")}
