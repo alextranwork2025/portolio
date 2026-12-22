@@ -155,3 +155,28 @@ Out of scope: external research certification, paid templates, accounts, persist
 
 ### Release decision (2026-12-19)
 Owner approved all BA Methodology content, five guides and interactive toolkit. Publication gate enabled; bilingual hub and stage URLs added to sitemap (78 total). Framework remains a proposed illustrative approach, not certified or claimed client outcomes. 26/26 unit tests, lint/build and 115 local production HTTP checks passed. Live verification and full device/keyboard follow-up tracked in #33 and #23. No persistence or new tracking.
+
+## v1.9 — BA Learning Hub (PF-023, 2026-12-22)
+
+**Status:** scope approved; bilingual content is draft, public release requires owner acceptance. Independent of v1.7/v1.8. No account, AI, backend, paid dependency or tracking.
+
+**Problem & outcome:** a viewer can see examples but needs a guided way to discover BA knowledge, apply it to illustrative problems, prepare interviews and track self-study. Success is the user navigating from a level to relevant lessons, understanding the example, trying an exercise and finding supporting evidence; validate through UAT, not invented adoption metrics.
+
+| BR | Requirement | Acceptance |
+|---|---|---|
+| LH-01 | Hub discoverability | Resources contains Learning Hub only when visible; exactly five section routes plus landing; no new top-level header items |
+| LH-02 | Four-level roadmap | Foundation, Junior, Middle, Senior each has goal, outcomes and lesson links; levels are suggested not certification requirements |
+| LH-03 | Knowledge Base | 15 distinct bilingual lessons with concept, action, example, deliverable and evidence link |
+| LH-04 | Domain Knowledge | 5 distinct domain guides with flow, entities, discovery questions, output and evidence; no regulatory calculation claims |
+| LH-05 | Practice | 10 original illustrative scenarios, recommended actions and extended exercises |
+| LH-06 | Interview | 50 bilingual distinct Q&A in five groups; answers expandable; examples are guidance, not claims |
+| LH-07 | Search/filter | Accent-insensitive text search, topic/level when applicable, remaining-only filter, counts, empty state and clear |
+| LH-08 | Progress | Explicit mark/unmark; share progress across VI/EN in same browser; local storage only, session fallback, reset confirmation; no telemetry |
+| LH-09 | Quiz | Each scenario has 3 choices, one recommended response, check, explanation, retry; no grade/certification |
+| LH-10 | QA and gate | Build, lint, automated and HTTP smoke, keyboard/locale, mobile review; prototype noindex, absent from production nav and sitemap and returns not found until approval |
+
+**Business rules:** stable content IDs across locales; no storing personal data; progress meaning is self-reported completion, not mastery. Reset only local Learning Hub data. Existing published routes unchanged. Preview content is explicitly marked illustrative and draft. No legal/financial rules asserted; domain samples require actual business owner validation.
+
+**UX:** Existing header Resources group, PageContainer/SectionTitle/Button/Badge. Module nav and four-level roadmap with contextual evidence. No new global style, theme or routing library. Native details, labeled radio controls, live result/feedback, responsive single-column and grids. Server localized data; client state only for filtering, quiz, local progress. Next SEO metadata reused; sitemap only published. 
+
+**Out of scope:** authentication, certificates, leaderboard, commercial course, CMS, tracking, AI, v1.7/v1.8. 

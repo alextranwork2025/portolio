@@ -93,3 +93,14 @@ Release gate enabled with explicit owner approval 2026-12-19, PR #32. Full devic
 No new packages, accounts, telemetry, personal records, AI. #23 remains usability/accessibility follow-up. No production merge before owner approval.
 
 Release approval received 2026-12-19, PR #34. Full accessibility and mobile review continues in #23; #33 records production verification.
+
+## v1.9 BA Learning Hub — PF-023 (#37, scope approved 2026-12-22)
+| Story / issue | Priority | Scope / acceptance reference |
+|---|---|---|
+| LH-01/02 (#38) | P0 | Hub and four-level roadmap, BRD LH-01/02 |
+| LH-03/04 (#39) | P0 | 15 lessons and 5 domains, BRD LH-03/04 |
+| LH-05/09 (#40) | P0/P1 | 10 scenarios and interactive quiz, BRD LH-05/09 |
+| LH-06/07 (#42) | P0/P1 | 50 interview Q&A and filters, BRD LH-06/07 |
+| LH-08/10 (#41) | P1/P0 | Local progress, QA, publish gate, BRD LH-08/10 |
+
+All stories in preview review until owner accepts content and release; no production publication in scope approval.

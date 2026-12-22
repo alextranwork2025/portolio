@@ -10,10 +10,10 @@ import { cn } from "@/lib/utils";
 import { createTranslator, withLocale } from "@/lib/i18n";
 import type { Locale } from "@/types/content";
 
-type Item = "projects" | "caseStudies" | "articles" | "artifacts" | "demos" | "methodology" | "about" | "skills" | "contact";
+type Item = "learning" | "projects" | "caseStudies" | "articles" | "artifacts" | "demos" | "methodology" | "about" | "skills" | "contact";
 type Group = "resources" | "profile";
 
-export function Navbar({ locale, showArticles = false, showArtifacts = false, showDemos = false, showMethodology = false }: { locale: Locale; showArticles?: boolean; showArtifacts?: boolean; showDemos?: boolean; showMethodology?: boolean }) {
+export function Navbar({ locale, showArticles = false, showArtifacts = false, showDemos = false, showMethodology = false, showLearning = false }: { locale: Locale; showArticles?: boolean; showArtifacts?: boolean; showDemos?: boolean; showMethodology?: boolean; showLearning?: boolean }) {
   const pathname = usePathname();
   const [openPath, setOpenPath] = useState<string | null>(null);
   const [dropdown, setDropdown] = useState<{ group: Group; path: string } | null>(null);
@@ -22,6 +22,7 @@ export function Navbar({ locale, showArticles = false, showArtifacts = false, sh
   const activeGroup = dropdown?.path === pathname ? dropdown.group : null;
   const t = createTranslator(locale);
   const resources: Item[] = [];
+  if (showLearning) resources.push("learning");
   if (showArticles) resources.push("articles");
   if (showArtifacts) resources.push("artifacts");
   if (showDemos) resources.push("demos");
@@ -30,7 +31,7 @@ export function Navbar({ locale, showArticles = false, showArtifacts = false, sh
   const groupLabels = { resources: locale === "vi" ? "Tài nguyên" : "Resources", profile: locale === "vi" ? "Hồ sơ" : "Profile" };
   const hrefFor = (item: Item) => withLocale(locale, item === "caseStudies" ? "/case-studies" : `/${item}`);
   const isActive = (item: Item) => pathname === hrefFor(item) || pathname.startsWith(hrefFor(item) + "/");
-  const labelFor = (item: Item) => item === "artifacts" ? (locale === "vi" ? "Tài liệu" : "Artifacts") : item === "demos" ? "Demo" : item === "methodology" ? (locale === "vi" ? "Phương pháp" : "Methodology") : t(`nav.${item}`);
+  const labelFor = (item: Item) => item === "learning" ? "Learning Hub" : item === "artifacts" ? (locale === "vi" ? "Tài liệu" : "Artifacts") : item === "demos" ? "Demo" : item === "methodology" ? (locale === "vi" ? "Phương pháp" : "Methodology") : t(`nav.${item}`);
   const itemStyle = (active: boolean) => cn("flex min-h-11 items-center rounded-lg px-3 text-sm font-medium whitespace-nowrap transition", active ? "bg-[var(--accent-soft)] text-[var(--accent)]" : "text-neutral-600 hover:bg-neutral-200/50 hover:text-neutral-950 dark:text-neutral-300 dark:hover:bg-neutral-800 dark:hover:text-neutral-50");
 
   useEffect(() => {
