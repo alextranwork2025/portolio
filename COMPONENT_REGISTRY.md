@@ -49,3 +49,6 @@ Reuse Navbar and LanguageSwitcher (Resources disclosure only), PageContainer, Se
 
 ## v1.9.1 SEO & Brand Identity
 Reuse Navbar, PageContainer, SectionTitle, Button, LanguageSwitcher, existing locale/theme styles and pageMetadata. New shared JsonLd safely serializes route-specific structured data via lib/structured-data.ts; brand assets are in public/brand. No parallel navigation or UI library.
+
+## v1.10 Homepage & Conversion Optimization
+Reuse Hero, ContactCTA, Container, SectionTitle, Button, Badge, Icon, ExperienceGrid, ExampleList, Navbar, locale/SEO helpers, existing demo catalog, publication gates and theme. Homepage composes compact server-rendered lab/resource links and existing cards; no new UI primitives, client state, dependencies or global CSS.

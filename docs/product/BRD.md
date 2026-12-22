@@ -190,3 +190,24 @@ Owner approved all BA Methodology content, five guides and interactive toolkit. 
 - BR-03: machine-readable WebSite, Person, ProfilePage and published BlogPosting data reflecting public content only; no unverified profiles, private information or invented dates.
 - BR-04: relevant internal links; maintain performance, dark mode and existing locale behavior. No new dependencies or analytics.
 - Acceptance: lint, build, existing and SEO tests, metadata/asset/route smoke checks, visual preview; owner approves logo and production publication. Search Console indexing/ranking is a separate monitoring action, never a guaranteed outcome.
+
+## PF-025 — Homepage & Conversion Optimization (v1.10)
+Scope approved 2026-12-22. Prioritize recruiter and hiring-manager journeys, with concise access to learning resources for BA readers. No AI, new personal facts, analytics, accounts, packages, or site-wide navigation changes.
+
+| ID | Business requirement | Acceptance |
+|---|---|---|
+| HP-01/02 | Identify Alex and professional value quickly; present verified experience, domain and visible lab count. | One H1 (name), localized role/value, project/CV/contact links, skill evidence; no unsupported claims. |
+| HP-03/04 | Highlight actual projects and simulated case studies distinctly. | Existing two project summaries and three cases; simulation clearly marked; detail and overview links work. |
+| HP-05/06 | Demonstrate practical ability and methodology. | Four currently visible labs link directly to existing simulations; respect publication gates; methodology and skill links work. |
+| HP-07 | Consolidate learning, artifacts, articles into a compact resources section. | Existing routes preserved; only visible/published content exposed per current gate. No article-detail changes. |
+| HP-08 | Reduce friction to contact and download. | Contact and CV accessible near top and bottom; preview/download distinction and Vietnamese PDF label retained. |
+| HP-09/10 | Accessible responsive layout and SEO regression. | Keyboard/focus, heading order, clear links, light/dark, VI/EN, no overflow; canonical/hreflang/OG/schema/sitemap/robots and CV X-Robots-Tag retained. |
+| HP-11 | Measurement planning only. | Define metrics, denominators, targets as hypotheses and baseline steps; no telemetry implemented. |
+| HP-12 | Test, preview and UAT. | Lint, build, unit and full route smoke; owner visual/content approval before merge. |
+
+### Measurement plan (not instrumented)
+- Five-second comprehension test: ask target participants to describe role, domain and next action; target >=80% correct (proposed).
+- Project/case discovery: sessions with at least one project/case detail visit / eligible homepage sessions, target >=30% (hypothesis).
+- Contact/CV intent: sessions with at least one contact CTA or CV download click / eligible homepage sessions, target >=5% (hypothesis; clicks not real interviews or downloads completed).
+- Core Web Vitals: assess actual field data where available; otherwise report lab measurements separately.
+- Establish baseline over a representative period before judging change. Search Console tracks organic impressions/clicks, not CTA conversion. Analytics requires separate owner approval; no cookies, event collection or third-party scripts added.

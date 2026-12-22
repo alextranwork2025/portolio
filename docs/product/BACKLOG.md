@@ -116,3 +116,22 @@ Owner approved all five story groups and content; release validation and deploym
 | SEO-03 | P0 | WebSite/Person/ProfilePage/BlogPosting structured data and internal learning link |
 | SEO-04 | P0 | Regression testing and preview review; production only on owner approval |
 | SEO-05 | P1 | Owner verifies Search Console access; submit sitemap and monitor search performance |
+
+## v1.10 Homepage & Conversion Optimization — PF-025 (#46)
+| Story | Priority | Points | Acceptance |
+|---|---|---:|---|
+| HP-01 | P0 | 3 | Hero identity, proposition, project/CV/contact links |
+| HP-02 | P0 | 2 | Verified highlights and professional profile |
+| HP-03 | P0 | 3 | Featured projects and routes |
+| HP-04 | P0 | 3 | Featured cases, simulation distinction |
+| HP-05 | P1 | 2 | Lab showcase and direct links |
+| HP-06 | P1 | 2 | Methodology and skills links |
+| HP-07 | P1 | 3 | Compact Knowledge & Resources |
+| HP-08 | P0 | 3 | Contact and CV CTA, preview retained |
+| HP-09 | P0 | 3 | Responsive and keyboard accessibility |
+| HP-10 | P0 | 3 | SEO/performance and regression |
+| HP-11 | P1 | 2 | Measurement definitions; no tracking |
+| HP-12 | P0 | 2 | Preview QA and separate release approval |
+| Total | | 31 | See BRD PF-025 |
+
+All stories reviewed in preview; owner release gate open. Full device and assistive-technology UAT remains tracked separately in #23.

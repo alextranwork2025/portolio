@@ -70,3 +70,6 @@ Estimate seven working days including content review, subject to UAT. Preview on
 
 ## v1.9.1 SEO & Brand Identity (2026-12-22)
 Owner requested SEO improvement and logo design; PF-024 (#44) is an incremental release without changing the approved AI Assistant hold. Implement brand assets, search/social metadata and structured data; validate and review preview before production. Search Console follow-up is separate.
+
+## v1.10 Homepage & Conversion Optimization (2026-12-22)
+PF-025 (#46), scope approved. Four stages: UX/hero/highlights; project/case/lab/resources hierarchy; CTA, responsive, SEO and measurement plan; regression, preview UAT and release gate. Original estimate 7 days, 31 story points, subject to actual QA/owner availability. No tracking or AI Assistant. Keep v1.9.1 SEO/brand and all route contracts. Production after separate owner review.
