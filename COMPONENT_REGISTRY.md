@@ -43,3 +43,6 @@ Reuse PageContainer, Badge, Button, SectionTitle, Container, Navbar, locale/SEO 
 
 ## v1.6 BA Methodology reuse
 Reuse PageContainer, Badge, Button, Container, SectionTitle, Navbar, locale/SEO helpers and existing portfolio paths. Server-rendered hub and details consume typed bilingual lib/methodology/catalog.ts; ReadinessChecklist is the isolated client component with pure checklist.ts state/Markdown helpers. No new UI package, persistent storage or theme changes. Shared navigation gains gated item and compact spacing only when methodology is visible.
+
+## v1.9 BA Learning Hub reuse
+Reuse Navbar and LanguageSwitcher (Resources disclosure only), PageContainer, SectionTitle, Button, Badge, existing theme tokens and SEO helper. Added LearningCatalog and LearningProgress for shared localized search/disclosure/quiz and browser-only progress across all Learning Hub sections. No new dependencies, global CSS or duplicate UI primitives.

@@ -57,3 +57,13 @@ Owner approved implementation of [PF-020 #31](https://github.com/alextranwork202
 Production v1.5 verified at commit 6f863a03, PR #32 / issue #31 closed. Owner requested continuation with [PF-021 #33](https://github.com/alextranwork2025/portolio/issues/33): bilingual BA Methodology, 5-stage iterative lifecycle and 25-item practical toolkit linked to existing proof-of-work. Preview-only until owner approves wording and release. v1.7 Professional Services remains planned, AI Assistant on hold; no analytics without approval.
 
 - v1.6 owner publication approved 2026-12-19; local production validation passed. Live verification in #33. Next v1.7 Professional Services, subject to service scope and wording approval. AI Assistant remains on hold.
+
+## v1.9 Learning Hub — independently approved scope (2026-12-22)
+Epic #37. v1.7 Services and v1.8 Toolkit remain proposed, not dependencies.
+- Sprint 1: LH-01/02 hub, four levels, BRD and linked stories.
+- Sprint 2: LH-03/04 15 bilingual lessons and five domain guides.
+- Sprint 3: LH-05/06/07/08/09 ten practice/quiz scenarios, fifty interview Q&A, filters and local progress.
+- Sprint 4: LH-10 review content, regression and route gates; owner release approval then merge and production smoke.
+Estimate seven working days including content review, subject to UAT. Preview only, owner approves release separately.
+
+- v1.9 owner approved content and official release 2026-12-22; gate enabled. Production verification in Epic #37 and PR #43. v1.7 and v1.8 remain proposed; AI Assistant on hold.
